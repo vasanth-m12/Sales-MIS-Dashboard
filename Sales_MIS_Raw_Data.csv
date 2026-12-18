@@ -1,0 +1,801 @@
+Order_ID,Order_Date,Region,Sales_Executive,Product,Category,Quantity,Unit_Price,Revenue,Unit_Cost,Total_Cost,Profit,Target,Payment_Mode,Order_Status
+SO-00381,2026-01-02,West,Rahul Menon,Printer,Electronics,7,13634.13,95438.91,8826.7,61786.9,33652.01,125000.0,Bank Transfer,Completed
+SO-00773,2026-01-02,South,Divya Rao,Laptop,Electronics,1,53297.87,53297.87,41535.01,41535.01,11762.86,125000.0,UPI,Completed
+SO-00575,2026-01-03,East,Priya Sharma,Laptop,Electronics,8,53126.78,425014.24,41871.76,334974.08,90040.16,50000.0,Credit Card,Completed
+SO-00104,2026-01-03,South,Divya Rao,Desk,Furniture,1,9594.3,9594.3,6917.58,6917.58,2676.72,100000.0,Bank Transfer,Completed
+SO-00707,2026-01-03,East,Priya Sharma,Router,Networking,3,4020.21,12060.63,2357.54,7072.62,4988.01,50000.0,UPI,Completed
+SO-00465,2026-01-03,North,Priya Sharma,Laptop,Electronics,1,48677.67,48677.67,41856.52,41856.52,6821.15,100000.0,Credit Card,Completed
+SO-00303,2026-01-04,Central,Arun Kumar,Mouse,Accessories,7,762.36,5336.52,362.1,2534.7,2801.82,100000.0,Cash,Completed
+SO-00790,2026-01-05,Central,Priya Sharma,Mouse,Accessories,7,765.01,5355.07,340.86,2386.02,2969.05,75000.0,Cash,Completed
+SO-00410,2026-01-05,North,Meera Nair,Desk,Furniture,7,10525.14,73675.98,6808.95,47662.65,26013.33,50000.0,Credit Card,Completed
+SO-00415,2026-01-06,South,Arun Kumar,Office Chair,Furniture,5,6557.68,32788.4,4372.63,21863.15,10925.25,125000.0,UPI,Pending
+SO-00478,2026-01-06,East,Priya Sharma,Keyboard,Accessories,1,1218.5,1218.5,645.91,645.91,572.59,150000.0,Cash,Completed
+SO-00233,2026-01-07,Central,Karthik Raj,Headset,Accessories,2,2327.12,4654.24,1292.11,2584.22,2070.02,75000.0,Credit Card,Completed
+SO-00369,2026-01-08,East,Sneha Iyer,Headset,Accessories,6,2178.54,13071.24,1290.08,7740.48,5330.76,75000.0,Cash,Completed
+SO-00170,2026-01-08,Central,Divya Rao,Printer,Electronics,2,13489.47,26978.94,9073.78,18147.56,8831.38,75000.0,Cash,Completed
+SO-00540,2026-01-08,South,Vikram Singh,Office Chair,Furniture,5,6340.06,31700.3,4623.97,23119.85,8580.45,100000.0,Bank Transfer,Completed
+SO-00300,2026-01-08,South,Rahul Menon,Mouse,Accessories,5,812.39,4061.95,341.15,1705.75,2356.2,50000.0,Bank Transfer,Completed
+SO-00272,2026-01-08,North,Arun Kumar,Headset,Accessories,7,2190.25,15331.75,1258.91,8812.37,6519.38,125000.0,Bank Transfer,Completed
+SO-00454,2026-01-09,Central,Rahul Menon,Router,Networking,3,3703.36,11110.08,2355.25,7065.75,4044.33,125000.0,Credit Card,Completed
+SO-00429,2026-01-09,South,Priya Sharma,Monitor,Electronics,5,13871.62,69358.1,10529.81,52649.05,16709.05,75000.0,Cash,Completed
+SO-00138,2026-01-11,North,Sneha Iyer,Desk,Furniture,8,9967.95,79743.6,6579.65,52637.2,27106.4,150000.0,Credit Card,Pending
+SO-00385,2026-01-11,South,Priya Sharma,Desk,Furniture,6,9629.97,57779.82,6917.58,41505.48,16274.34,100000.0,Bank Transfer,Completed
+SO-00787,2026-01-11,West,Karthik Raj,Monitor,Electronics,5,15563.43,77817.15,10224.52,51122.6,26694.55,100000.0,Credit Card,Completed
+SO-00663,2026-01-12,East,Meera Nair,Office Chair,Furniture,5,6481.26,32406.3,4551.02,22755.1,9651.2,125000.0,UPI,Completed
+SO-00147,2026-01-12,East,Rahul Menon,Keyboard,Accessories,2,1128.79,2257.58,669.91,1339.82,917.76,125000.0,Credit Card,Completed
+SO-00117,2026-01-13,South,Arun Kumar,Keyboard,Accessories,2,1299.85,2599.7,669.66,1339.32,1260.38,50000.0,Credit Card,Completed
+SO-00328,2026-01-13,West,Rahul Menon,Keyboard,Accessories,4,1316.72,5266.88,660.77,2643.08,2623.8,150000.0,Credit Card,Completed
+SO-00250,2026-01-14,West,Arun Kumar,SSD,Storage,3,5923.48,17770.44,4266.83,12800.49,4969.95,50000.0,UPI,Completed
+SO-00056,2026-01-15,West,Arun Kumar,Headset,Accessories,3,2046.42,6139.26,1222.27,3666.81,2472.45,150000.0,Bank Transfer,Completed
+SO-00397,2026-01-15,East,Arun Kumar,Printer,Electronics,6,12785.12,76710.72,8893.64,53361.84,23348.88,125000.0,UPI,Completed
+SO-00562,2026-01-15,West,Divya Rao,Router,Networking,5,3752.11,18760.55,2439.22,12196.1,6564.45,75000.0,Cash,Completed
+SO-00352,2026-01-16,Central,Sneha Iyer,Desk,Furniture,8,10520.42,84163.36,6748.7,53989.6,30173.76,125000.0,Credit Card,Completed
+SO-00699,2026-01-17,Central,Meera Nair,Laptop,Electronics,6,57028.93,342173.58,40445.75,242674.5,99499.08,50000.0,UPI,Completed
+SO-00574,2026-01-17,East,Meera Nair,Headset,Accessories,7,2148.51,15039.57,1272.22,8905.54,6134.03,50000.0,Bank Transfer,Completed
+SO-00546,2026-01-18,Central,Vikram Singh,Router,Networking,3,3960.23,11880.69,2377.77,7133.31,4747.38,125000.0,Cash,Completed
+SO-00584,2026-01-18,West,Meera Nair,Router,Networking,2,3642.16,7284.32,2352.08,4704.16,2580.16,75000.0,Bank Transfer,Completed
+SO-00542,2026-01-19,West,Rahul Menon,Keyboard,Accessories,3,1197.44,3592.32,641.74,1925.22,1667.1,150000.0,UPI,Completed
+SO-00150,2026-01-20,East,Meera Nair,SSD,Storage,3,6173.46,18520.38,4101.82,12305.46,6214.92,150000.0,Credit Card,Completed
+SO-00619,2026-01-21,Central,Vikram Singh,Desk,Furniture,8,9725.3,77802.4,6649.84,53198.72,24603.68,125000.0,Bank Transfer,Completed
+SO-00279,2026-01-22,North,Rahul Menon,SSD,Storage,3,6329.64,18988.92,4326.7,12980.1,6008.82,100000.0,Cash,Completed
+SO-00036,2026-01-22,North,Rahul Menon,Printer,Electronics,5,13135.26,65676.3,9340.98,46704.9,18971.4,150000.0,Bank Transfer,Cancelled
+SO-00518,2026-01-23,West,Sneha Iyer,Mouse,Accessories,1,786.73,786.73,357.1,357.1,429.63,100000.0,Cash,Completed
+SO-00045,2026-01-23,West,Rahul Menon,Printer,Electronics,3,13294.1,39882.3,9238.68,27716.04,12166.26,125000.0,Credit Card,Cancelled
+SO-00387,2026-01-23,East,Karthik Raj,Mouse,Accessories,5,838.63,4193.15,339.8,1699.0,2494.15,150000.0,Cash,Completed
+SO-00659,2026-01-25,West,Meera Nair,Headset,Accessories,5,2390.22,11951.1,1228.5,6142.5,5808.6,100000.0,UPI,Completed
+SO-00069,2026-01-26,East,Divya Rao,Headset,Accessories,5,2460.38,12301.9,1212.85,6064.25,6237.65,100000.0,Bank Transfer,Completed
+SO-00127,2026-01-27,North,Arun Kumar,Desk,Furniture,1,8740.99,8740.99,6703.63,6703.63,2037.36,75000.0,Bank Transfer,Completed
+SO-00217,2026-01-27,Central,Divya Rao,Headset,Accessories,2,2373.9,4747.8,1296.55,2593.1,2154.7,50000.0,Cash,Completed
+SO-00280,2026-01-28,West,Rahul Menon,Router,Networking,4,3899.35,15597.4,2492.06,9968.24,5629.16,50000.0,UPI,Completed
+SO-00439,2026-01-28,South,Rahul Menon,Laptop,Electronics,5,51771.08,258855.4,42037.03,210185.15,48670.25,75000.0,UPI,Completed
+SO-00246,2026-01-29,Central,Divya Rao,Keyboard,Accessories,3,1209.55,3628.65,675.35,2026.05,1602.6,100000.0,Cash,Cancelled
+SO-00007,2026-01-29,North,Vikram Singh,Monitor,Electronics,1,14803.14,14803.14,10732.71,10732.71,4070.43,100000.0,UPI,Completed
+SO-00678,2026-01-29,East,Priya Sharma,Mouse,Accessories,3,835.4,2506.2,343.79,1031.37,1474.83,75000.0,Bank Transfer,Completed
+SO-00431,2026-01-29,North,Arun Kumar,Monitor,Electronics,5,14146.83,70734.15,10258.14,51290.7,19443.45,125000.0,UPI,Completed
+SO-00753,2026-01-29,South,Meera Nair,Laptop,Electronics,4,57628.21,230512.84,40699.82,162799.28,67713.56,50000.0,Bank Transfer,Completed
+SO-00001,2026-01-30,South,Divya Rao,Laptop,Electronics,3,57391.8,172175.4,42012.31,126036.93,46138.47,50000.0,Cash,Completed
+SO-00196,2026-01-30,Central,Arun Kumar,Office Chair,Furniture,4,7028.71,28114.84,4538.93,18155.72,9959.12,125000.0,UPI,Completed
+SO-00728,2026-01-30,East,Meera Nair,Office Chair,Furniture,8,6945.96,55567.68,4503.1,36024.8,19542.88,50000.0,Bank Transfer,Completed
+SO-00172,2026-01-31,North,Divya Rao,Monitor,Electronics,1,13564.56,13564.56,10758.2,10758.2,2806.36,150000.0,Bank Transfer,Completed
+SO-00359,2026-01-31,North,Meera Nair,Printer,Electronics,3,12234.9,36704.7,9072.28,27216.84,9487.86,125000.0,Cash,Completed
+SO-00033,2026-01-31,North,Meera Nair,Office Chair,Furniture,3,7069.93,21209.79,4367.3,13101.9,8107.89,100000.0,Bank Transfer,Completed
+SO-00133,2026-01-31,West,Priya Sharma,Monitor,Electronics,8,16169.23,129353.84,10826.55,86612.4,42741.44,100000.0,Bank Transfer,Completed
+SO-00695,2026-01-31,West,Karthik Raj,Laptop,Electronics,2,54710.07,109420.14,41936.93,83873.86,25546.28,150000.0,Bank Transfer,Completed
+SO-00581,2026-02-01,South,Divya Rao,Mouse,Accessories,6,827.19,4963.14,356.97,2141.82,2821.32,75000.0,UPI,Completed
+SO-00376,2026-02-01,North,Sneha Iyer,Laptop,Electronics,8,52209.69,417677.52,42105.94,336847.52,80830.0,150000.0,Cash,Completed
+SO-00791,2026-02-01,South,Rahul Menon,Headset,Accessories,5,2271.7,11358.5,1240.41,6202.05,5156.45,75000.0,Cash,Pending
+SO-00674,2026-02-01,North,Divya Rao,Mouse,Accessories,3,735.27,2205.81,340.5,1021.5,1184.31,125000.0,Cash,Completed
+SO-00700,2026-02-01,Central,Rahul Menon,Office Chair,Furniture,2,7586.14,15172.28,4501.9,9003.8,6168.48,50000.0,Credit Card,Completed
+SO-00243,2026-02-01,Central,Priya Sharma,SSD,Storage,5,6641.56,33207.8,4323.82,21619.1,11588.7,125000.0,Credit Card,Cancelled
+SO-00010,2026-02-01,East,Vikram Singh,Mouse,Accessories,1,717.53,717.53,363.51,363.51,354.02,75000.0,Bank Transfer,Completed
+SO-00087,2026-02-02,East,Arun Kumar,Desk,Furniture,1,9001.81,9001.81,6641.79,6641.79,2360.02,150000.0,Cash,Completed
+SO-00218,2026-02-02,South,Arun Kumar,Mouse,Accessories,3,785.73,2357.19,351.11,1053.33,1303.86,100000.0,Credit Card,Cancelled
+SO-00588,2026-02-03,South,Karthik Raj,Monitor,Electronics,3,16016.54,48049.62,10337.4,31012.2,17037.42,125000.0,Cash,Completed
+SO-00580,2026-02-03,North,Arun Kumar,Desk,Furniture,8,9523.39,76187.12,6499.91,51999.28,24187.84,150000.0,Credit Card,Pending
+SO-00258,2026-02-04,East,Priya Sharma,Monitor,Electronics,4,13852.33,55409.32,10790.95,43163.8,12245.52,125000.0,Cash,Pending
+SO-00460,2026-02-05,West,Divya Rao,Mouse,Accessories,2,739.76,1479.52,341.22,682.44,797.08,100000.0,Credit Card,Completed
+SO-00583,2026-02-05,West,Rahul Menon,Office Chair,Furniture,5,6967.51,34837.55,4656.26,23281.3,11556.25,50000.0,Credit Card,Completed
+SO-00516,2026-02-05,South,Priya Sharma,Keyboard,Accessories,5,1104.59,5522.95,669.45,3347.25,2175.7,100000.0,Cash,Completed
+SO-00171,2026-02-05,South,Rahul Menon,Office Chair,Furniture,6,6912.8,41476.8,4508.77,27052.62,14424.18,50000.0,Credit Card,Completed
+SO-00322,2026-02-05,Central,Karthik Raj,Mouse,Accessories,2,719.72,1439.44,353.55,707.1,732.34,50000.0,Credit Card,Completed
+SO-00480,2026-02-06,North,Rahul Menon,Desk,Furniture,6,10297.64,61785.84,6725.75,40354.5,21431.34,150000.0,UPI,Completed
+SO-00310,2026-02-06,South,Arun Kumar,Keyboard,Accessories,8,1229.28,9834.24,671.9,5375.2,4459.04,125000.0,Credit Card,Completed
+SO-00501,2026-02-07,North,Divya Rao,Router,Networking,1,4130.16,4130.16,2415.94,2415.94,1714.22,150000.0,Cash,Pending
+SO-00120,2026-02-08,South,Rahul Menon,Keyboard,Accessories,8,1120.71,8965.68,636.78,5094.24,3871.44,100000.0,Cash,Completed
+SO-00538,2026-02-08,West,Divya Rao,Headset,Accessories,4,2391.63,9566.52,1270.99,5083.96,4482.56,75000.0,Bank Transfer,Completed
+SO-00365,2026-02-08,South,Sneha Iyer,Mouse,Accessories,1,756.79,756.79,347.69,347.69,409.1,50000.0,Credit Card,Completed
+SO-00778,2026-02-09,Central,Karthik Raj,SSD,Storage,3,5883.69,17651.07,4345.04,13035.12,4615.95,50000.0,Credit Card,Completed
+SO-00497,2026-02-09,North,Rahul Menon,Printer,Electronics,1,13788.49,13788.49,9016.6,9016.6,4771.89,50000.0,Cash,Pending
+SO-00724,2026-02-09,East,Vikram Singh,Mouse,Accessories,2,785.75,1571.5,344.63,689.26,882.24,75000.0,Credit Card,Completed
+SO-00313,2026-02-09,North,Karthik Raj,Office Chair,Furniture,7,7401.74,51812.18,4638.75,32471.25,19340.93,125000.0,UPI,Completed
+SO-00726,2026-02-09,Central,Divya Rao,SSD,Storage,2,6360.95,12721.9,4181.05,8362.1,4359.8,75000.0,Bank Transfer,Completed
+SO-00198,2026-02-09,East,Rahul Menon,Monitor,Electronics,4,14117.45,56469.8,10630.63,42522.52,13947.28,150000.0,Bank Transfer,Pending
+SO-00784,2026-02-10,West,Arun Kumar,Printer,Electronics,7,13654.56,95581.92,9084.85,63593.95,31987.97,150000.0,Bank Transfer,Completed
+SO-00783,2026-02-10,North,Meera Nair,Router,Networking,3,3772.91,11318.73,2495.13,7485.39,3833.34,150000.0,Bank Transfer,Completed
+SO-00418,2026-02-10,South,Divya Rao,Mouse,Accessories,2,839.56,1679.12,348.79,697.58,981.54,100000.0,UPI,Completed
+SO-00436,2026-02-11,East,Rahul Menon,Keyboard,Accessories,3,1317.43,3952.29,665.17,1995.51,1956.78,150000.0,Bank Transfer,Completed
+SO-00386,2026-02-11,North,Vikram Singh,Router,Networking,8,3683.91,29471.28,2369.94,18959.52,10511.76,150000.0,UPI,Completed
+SO-00221,2026-02-12,West,Sneha Iyer,SSD,Storage,1,5977.0,5977.0,4283.3,4283.3,1693.7,100000.0,UPI,Completed
+SO-00018,2026-02-12,South,Rahul Menon,Monitor,Electronics,8,14800.54,118404.32,10567.4,84539.2,33865.12,100000.0,Cash,Completed
+SO-00759,2026-02-12,West,Priya Sharma,Router,Networking,6,4021.26,24127.56,2366.27,14197.62,9929.94,150000.0,Cash,Completed
+SO-00157,2026-02-12,North,Arun Kumar,Router,Networking,2,3947.65,7895.3,2475.53,4951.06,2944.24,75000.0,Cash,Completed
+SO-00074,2026-02-13,South,Karthik Raj,Monitor,Electronics,4,14832.29,59329.16,10194.17,40776.68,18552.48,100000.0,Credit Card,Completed
+SO-00434,2026-02-13,East,Priya Sharma,Router,Networking,8,3570.54,28564.32,2467.31,19738.48,8825.84,75000.0,Bank Transfer,Completed
+SO-00705,2026-02-13,East,Priya Sharma,Desk,Furniture,1,9923.42,9923.42,6897.4,6897.4,3026.02,50000.0,Credit Card,Completed
+SO-00604,2026-02-14,East,Rahul Menon,SSD,Storage,1,6598.37,6598.37,4139.18,4139.18,2459.19,100000.0,Cash,Completed
+SO-00443,2026-02-14,East,Karthik Raj,Router,Networking,6,4090.96,24545.76,2431.25,14587.5,9958.26,50000.0,UPI,Completed
+SO-00670,2026-02-14,South,Arun Kumar,Printer,Electronics,3,13438.08,40314.24,9066.87,27200.61,13113.63,125000.0,Bank Transfer,Completed
+SO-00414,2026-02-14,South,Karthik Raj,Mouse,Accessories,5,690.15,3450.75,343.47,1717.35,1733.4,75000.0,Credit Card,Completed
+SO-00682,2026-02-15,Central,Karthik Raj,Mouse,Accessories,7,706.81,4947.67,346.57,2425.99,2521.68,150000.0,Cash,Completed
+SO-00462,2026-02-16,South,Divya Rao,Keyboard,Accessories,1,1149.25,1149.25,633.99,633.99,515.26,125000.0,Bank Transfer,Completed
+SO-00306,2026-02-16,Central,Meera Nair,Monitor,Electronics,3,15240.83,45722.49,10254.11,30762.33,14960.16,100000.0,Cash,Pending
+SO-00118,2026-02-16,West,Arun Kumar,Office Chair,Furniture,7,7397.28,51780.96,4408.57,30859.99,20920.97,50000.0,Credit Card,Completed
+SO-00241,2026-02-16,Central,Priya Sharma,Headset,Accessories,1,2274.79,2274.79,1226.0,1226.0,1048.79,100000.0,Bank Transfer,Pending
+SO-00769,2026-02-16,North,Priya Sharma,Router,Networking,6,3802.16,22812.96,2367.47,14204.82,8608.14,150000.0,Bank Transfer,Completed
+SO-00100,2026-02-16,East,Divya Rao,Keyboard,Accessories,8,1209.12,9672.96,659.58,5276.64,4396.32,75000.0,Credit Card,Completed
+SO-00620,2026-02-16,Central,Rahul Menon,Mouse,Accessories,7,730.18,5111.26,353.94,2477.58,2633.68,100000.0,Credit Card,Completed
+SO-00721,2026-02-16,West,Arun Kumar,Office Chair,Furniture,4,6994.57,27978.28,4449.21,17796.84,10181.44,125000.0,Credit Card,Completed
+SO-00329,2026-02-17,West,Rahul Menon,Laptop,Electronics,3,53263.01,159789.03,41096.59,123289.77,36499.26,125000.0,Credit Card,Completed
+SO-00256,2026-02-18,South,Meera Nair,Desk,Furniture,6,9899.77,59398.62,6863.25,41179.5,18219.12,50000.0,UPI,Completed
+SO-00528,2026-02-18,West,Vikram Singh,Laptop,Electronics,8,49758.24,398065.92,42563.51,340508.08,57557.84,50000.0,Credit Card,Completed
+SO-00522,2026-02-18,East,Arun Kumar,Printer,Electronics,1,11883.82,11883.82,9257.7,9257.7,2626.12,150000.0,UPI,Completed
+SO-00408,2026-02-18,Central,Priya Sharma,Desk,Furniture,4,9206.18,36824.72,6597.22,26388.88,10435.84,100000.0,UPI,Completed
+SO-00457,2026-02-19,North,Rahul Menon,Desk,Furniture,7,8847.95,61935.65,6863.37,48043.59,13892.06,100000.0,UPI,Completed
+SO-00752,2026-02-19,West,Arun Kumar,Mouse,Accessories,8,708.25,5666.0,356.22,2849.76,2816.24,75000.0,Credit Card,Completed
+SO-00182,2026-02-20,West,Arun Kumar,Desk,Furniture,8,9631.11,77048.88,6919.58,55356.64,21692.24,150000.0,Cash,Completed
+SO-00357,2026-02-20,South,Karthik Raj,Monitor,Electronics,7,14434.12,101038.84,10194.11,71358.77,29680.07,50000.0,Credit Card,Completed
+SO-00273,2026-02-20,Central,Divya Rao,Headset,Accessories,3,2209.36,6628.08,1221.28,3663.84,2964.24,75000.0,UPI,Completed
+SO-00058,2026-02-21,North,Rahul Menon,Office Chair,Furniture,7,6257.68,43803.76,4525.07,31675.49,12128.27,100000.0,Credit Card,Completed
+SO-00390,2026-02-21,South,Meera Nair,Desk,Furniture,3,9614.07,28842.21,6584.13,19752.39,9089.82,50000.0,Bank Transfer,Completed
+SO-00536,2026-02-21,Central,Karthik Raj,Mouse,Accessories,6,739.13,4434.78,354.57,2127.42,2307.36,100000.0,Bank Transfer,Pending
+SO-00750,2026-02-22,West,Divya Rao,Printer,Electronics,6,12702.27,76213.62,8869.15,53214.9,22998.72,125000.0,Cash,Completed
+SO-00533,2026-02-22,East,Vikram Singh,Keyboard,Accessories,7,1124.83,7873.81,632.52,4427.64,3446.17,125000.0,Cash,Cancelled
+SO-00178,2026-02-23,North,Sneha Iyer,Office Chair,Furniture,2,6692.2,13384.4,4570.76,9141.52,4242.88,150000.0,UPI,Completed
+SO-00083,2026-02-23,South,Rahul Menon,Headset,Accessories,2,2067.53,4135.06,1278.43,2556.86,1578.2,100000.0,UPI,Pending
+SO-00287,2026-02-23,South,Rahul Menon,Printer,Electronics,3,11598.9,34796.7,8798.2,26394.6,8402.1,150000.0,UPI,Completed
+SO-00350,2026-02-24,West,Vikram Singh,SSD,Storage,8,6351.46,50811.68,4236.36,33890.88,16920.8,125000.0,Credit Card,Completed
+SO-00168,2026-02-25,North,Divya Rao,Monitor,Electronics,8,14240.9,113927.2,10324.18,82593.44,31333.76,50000.0,UPI,Completed
+SO-00467,2026-02-25,East,Vikram Singh,Keyboard,Accessories,5,1126.58,5632.9,637.52,3187.6,2445.3,75000.0,Cash,Pending
+SO-00623,2026-02-25,North,Karthik Raj,Laptop,Electronics,4,53147.39,212589.56,41231.69,164926.76,47662.8,50000.0,Cash,Completed
+SO-00187,2026-02-25,South,Rahul Menon,Desk,Furniture,1,10556.49,10556.49,6571.42,6571.42,3985.07,75000.0,Bank Transfer,Completed
+SO-00041,2026-02-25,North,Karthik Raj,Headset,Accessories,6,2376.38,14258.28,1216.78,7300.68,6957.6,75000.0,Cash,Completed
+SO-00532,2026-02-25,East,Vikram Singh,SSD,Storage,4,6304.42,25217.68,4303.13,17212.52,8005.16,50000.0,Credit Card,Completed
+SO-00262,2026-02-26,East,Rahul Menon,Headset,Accessories,6,2397.55,14385.3,1253.84,7523.04,6862.26,150000.0,Cash,Completed
+SO-00703,2026-02-26,East,Priya Sharma,Laptop,Electronics,6,52696.99,316181.94,40697.38,244184.28,71997.66,100000.0,Bank Transfer,Completed
+SO-00685,2026-02-26,South,Vikram Singh,Laptop,Electronics,2,51973.73,103947.46,40951.45,81902.9,22044.56,50000.0,Credit Card,Completed
+SO-00704,2026-02-27,West,Meera Nair,Desk,Furniture,4,9713.15,38852.6,6600.0,26400.0,12452.6,150000.0,Cash,Pending
+SO-00411,2026-02-28,East,Sneha Iyer,SSD,Storage,4,6355.35,25421.4,4167.41,16669.64,8751.76,150000.0,UPI,Completed
+SO-00544,2026-02-28,East,Divya Rao,Printer,Electronics,8,11643.23,93145.84,8863.99,70911.92,22233.92,75000.0,Bank Transfer,Pending
+SO-00761,2026-02-28,South,Priya Sharma,Keyboard,Accessories,2,1142.18,2284.36,652.63,1305.26,979.1,75000.0,UPI,Completed
+SO-00259,2026-02-28,Central,Vikram Singh,Desk,Furniture,1,10497.43,10497.43,6945.45,6945.45,3551.98,125000.0,Cash,Completed
+SO-00661,2026-03-01,Central,Meera Nair,Headset,Accessories,2,2262.41,4524.82,1270.2,2540.4,1984.42,100000.0,UPI,Cancelled
+SO-00230,2026-03-01,West,Rahul Menon,Mouse,Accessories,6,768.32,4609.92,356.96,2141.76,2468.16,50000.0,Credit Card,Completed
+SO-00392,2026-03-01,Central,Priya Sharma,Monitor,Electronics,2,13881.32,27762.64,10550.31,21100.62,6662.02,50000.0,Bank Transfer,Completed
+SO-00251,2026-03-01,East,Karthik Raj,SSD,Storage,5,5730.94,28654.7,4323.54,21617.7,7037.0,75000.0,Credit Card,Completed
+SO-00564,2026-03-02,South,Divya Rao,Router,Networking,7,4226.99,29588.93,2342.28,16395.96,13192.97,100000.0,UPI,Completed
+SO-00349,2026-03-02,North,Arun Kumar,Desk,Furniture,1,9896.45,9896.45,6948.82,6948.82,2947.63,150000.0,Cash,Completed
+SO-00023,2026-03-02,West,Karthik Raj,Headset,Accessories,4,2305.99,9223.96,1213.44,4853.76,4370.2,100000.0,UPI,Completed
+SO-00469,2026-03-02,Central,Vikram Singh,Keyboard,Accessories,1,1126.88,1126.88,646.5,646.5,480.38,150000.0,Bank Transfer,Completed
+SO-00635,2026-03-03,East,Sneha Iyer,Laptop,Electronics,6,55651.24,333907.44,40315.47,241892.82,92014.62,125000.0,UPI,Completed
+SO-00253,2026-03-04,Central,Meera Nair,Desk,Furniture,8,9784.04,78272.32,6569.37,52554.96,25717.36,50000.0,Bank Transfer,Completed
+SO-00072,2026-03-05,West,Karthik Raj,Laptop,Electronics,5,50245.32,251226.6,42278.06,211390.3,39836.3,50000.0,Bank Transfer,Completed
+SO-00523,2026-03-06,West,Priya Sharma,Laptop,Electronics,4,49549.54,198198.16,41793.71,167174.84,31023.32,125000.0,Bank Transfer,Completed
+SO-00398,2026-03-07,South,Meera Nair,Laptop,Electronics,6,51494.67,308968.02,40391.74,242350.44,66617.58,125000.0,Bank Transfer,Completed
+SO-00052,2026-03-07,Central,Divya Rao,Keyboard,Accessories,7,1292.12,9044.84,650.45,4553.15,4491.69,100000.0,Bank Transfer,Completed
+SO-00543,2026-03-07,East,Priya Sharma,SSD,Storage,3,5955.91,17867.73,4167.39,12502.17,5365.56,150000.0,Credit Card,Completed
+SO-00426,2026-03-08,West,Karthik Raj,SSD,Storage,2,6667.09,13334.18,4117.5,8235.0,5099.18,50000.0,Credit Card,Pending
+SO-00102,2026-03-08,South,Meera Nair,Monitor,Electronics,8,14265.55,114124.4,10718.74,85749.92,28374.48,125000.0,Bank Transfer,Completed
+SO-00664,2026-03-09,South,Priya Sharma,Headset,Accessories,8,2035.53,16284.24,1258.17,10065.36,6218.88,75000.0,Credit Card,Completed
+SO-00653,2026-03-09,East,Divya Rao,Keyboard,Accessories,3,1300.74,3902.22,630.64,1891.92,2010.3,150000.0,Cash,Completed
+SO-00339,2026-03-09,Central,Karthik Raj,Router,Networking,6,4071.59,24429.54,2467.14,14802.84,9626.7,100000.0,Credit Card,Completed
+SO-00009,2026-03-09,East,Meera Nair,Desk,Furniture,1,9910.99,9910.99,6518.86,6518.86,3392.13,100000.0,UPI,Pending
+SO-00224,2026-03-09,East,Arun Kumar,Desk,Furniture,5,10220.61,51103.05,6614.23,33071.15,18031.9,75000.0,Cash,Completed
+SO-00735,2026-03-11,East,Sneha Iyer,Office Chair,Furniture,7,7248.37,50738.59,4493.71,31455.97,19282.62,100000.0,Bank Transfer,Completed
+SO-00142,2026-03-13,West,Arun Kumar,SSD,Storage,5,5958.68,29793.4,4335.18,21675.9,8117.5,125000.0,UPI,Pending
+SO-00363,2026-03-16,South,Meera Nair,Printer,Electronics,7,13566.94,94968.58,9073.48,63514.36,31454.22,150000.0,Cash,Completed
+SO-00078,2026-03-17,West,Vikram Singh,Desk,Furniture,7,9822.87,68760.09,6548.06,45836.42,22923.67,150000.0,Cash,Pending
+SO-00032,2026-03-17,West,Divya Rao,Mouse,Accessories,2,740.83,1481.66,344.19,688.38,793.28,125000.0,Credit Card,Completed
+SO-00326,2026-03-18,West,Sneha Iyer,Router,Networking,1,4144.76,4144.76,2367.43,2367.43,1777.33,75000.0,Cash,Completed
+SO-00567,2026-03-18,North,Arun Kumar,Desk,Furniture,6,10218.88,61313.28,6693.77,40162.62,21150.66,75000.0,UPI,Completed
+SO-00412,2026-03-18,West,Karthik Raj,Router,Networking,4,3919.27,15677.08,2484.36,9937.44,5739.64,150000.0,Credit Card,Completed
+SO-00486,2026-03-19,East,Rahul Menon,Monitor,Electronics,8,16057.03,128456.24,10586.35,84690.8,43765.44,100000.0,UPI,Completed
+SO-00626,2026-03-19,West,Karthik Raj,SSD,Storage,2,6370.91,12741.82,4202.78,8405.56,4336.26,50000.0,UPI,Completed
+SO-00148,2026-03-20,West,Sneha Iyer,Office Chair,Furniture,4,7117.08,28468.32,4656.93,18627.72,9840.6,125000.0,Credit Card,Pending
+SO-00637,2026-03-20,East,Priya Sharma,Laptop,Electronics,6,48580.16,291480.96,42570.82,255424.92,36056.04,75000.0,UPI,Completed
+SO-00719,2026-03-20,South,Karthik Raj,Office Chair,Furniture,2,6727.11,13454.22,4614.98,9229.96,4224.26,100000.0,Cash,Completed
+SO-00327,2026-03-20,East,Vikram Singh,Router,Networking,4,3876.5,15506.0,2494.17,9976.68,5529.32,150000.0,UPI,Completed
+SO-00566,2026-03-21,North,Karthik Raj,Laptop,Electronics,2,51217.61,102435.22,39836.85,79673.7,22761.52,50000.0,Bank Transfer,Completed
+SO-00510,2026-03-21,North,Arun Kumar,Monitor,Electronics,8,15608.62,124868.96,10874.11,86992.88,37876.08,50000.0,Cash,Pending
+SO-00189,2026-03-21,West,Karthik Raj,Router,Networking,2,3703.81,7407.62,2379.8,4759.6,2648.02,150000.0,Bank Transfer,Completed
+SO-00384,2026-03-22,North,Sneha Iyer,SSD,Storage,4,6783.71,27134.84,4276.49,17105.96,10028.88,125000.0,Cash,Completed
+SO-00593,2026-03-22,South,Divya Rao,Printer,Electronics,8,13287.29,106298.32,8773.43,70187.44,36110.88,50000.0,Cash,Completed
+SO-00097,2026-03-22,Central,Divya Rao,Laptop,Electronics,4,52004.69,208018.76,41296.51,165186.04,42832.72,50000.0,Cash,Completed
+SO-00119,2026-03-23,East,Karthik Raj,Office Chair,Furniture,8,6517.92,52143.36,4413.5,35308.0,16835.36,150000.0,Cash,Completed
+SO-00315,2026-03-23,North,Priya Sharma,Mouse,Accessories,2,704.04,1408.08,361.26,722.52,685.56,75000.0,Credit Card,Completed
+SO-00508,2026-03-24,North,Meera Nair,Laptop,Electronics,1,51629.36,51629.36,42292.64,42292.64,9336.72,125000.0,Cash,Completed
+SO-00483,2026-03-25,South,Vikram Singh,Headset,Accessories,5,2240.29,11201.45,1255.11,6275.55,4925.9,150000.0,Credit Card,Cancelled
+SO-00568,2026-03-25,East,Meera Nair,Laptop,Electronics,3,49693.35,149080.05,39827.81,119483.43,29596.62,125000.0,Bank Transfer,Completed
+SO-00617,2026-03-25,East,Rahul Menon,Keyboard,Accessories,5,1253.23,6266.15,661.75,3308.75,2957.4,100000.0,Bank Transfer,Pending
+SO-00696,2026-03-26,East,Vikram Singh,Desk,Furniture,3,10405.05,31215.15,6575.33,19725.99,11489.16,150000.0,UPI,Completed
+SO-00346,2026-03-27,South,Rahul Menon,Headset,Accessories,4,2404.21,9616.84,1275.79,5103.16,4513.68,75000.0,UPI,Completed
+SO-00211,2026-03-29,South,Divya Rao,Laptop,Electronics,2,54488.2,108976.4,42016.94,84033.88,24942.52,125000.0,Cash,Completed
+SO-00380,2026-03-29,West,Meera Nair,Mouse,Accessories,5,765.15,3825.75,351.07,1755.35,2070.4,50000.0,Credit Card,Completed
+SO-00206,2026-03-30,North,Divya Rao,Office Chair,Furniture,4,7428.07,29712.28,4567.31,18269.24,11443.04,50000.0,Credit Card,Completed
+SO-00209,2026-03-30,North,Rahul Menon,Keyboard,Accessories,8,1296.65,10373.2,642.6,5140.8,5232.4,75000.0,UPI,Completed
+SO-00618,2026-03-30,Central,Meera Nair,Office Chair,Furniture,5,6671.94,33359.7,4650.84,23254.2,10105.5,50000.0,Bank Transfer,Completed
+SO-00509,2026-03-31,West,Arun Kumar,Keyboard,Accessories,3,1301.19,3903.57,661.98,1985.94,1917.63,50000.0,UPI,Completed
+SO-00292,2026-03-31,South,Meera Nair,Office Chair,Furniture,1,7608.21,7608.21,4607.58,4607.58,3000.63,50000.0,UPI,Completed
+SO-00744,2026-04-01,South,Rahul Menon,Printer,Electronics,1,12196.78,12196.78,9048.4,9048.4,3148.38,150000.0,Cash,Pending
+SO-00216,2026-04-01,South,Meera Nair,Router,Networking,7,4190.0,29330.0,2369.45,16586.15,12743.85,75000.0,Bank Transfer,Completed
+SO-00779,2026-04-01,South,Sneha Iyer,Mouse,Accessories,3,765.48,2296.44,346.71,1040.13,1256.31,150000.0,Bank Transfer,Completed
+SO-00505,2026-04-02,West,Divya Rao,Mouse,Accessories,2,769.3,1538.6,341.62,683.24,855.36,100000.0,Cash,Completed
+SO-00281,2026-04-03,East,Meera Nair,Office Chair,Furniture,4,6528.25,26113.0,4579.21,18316.84,7796.16,75000.0,Credit Card,Completed
+SO-00111,2026-04-03,North,Rahul Menon,Headset,Accessories,8,2292.43,18339.44,1234.82,9878.56,8460.88,125000.0,Cash,Completed
+SO-00143,2026-04-03,Central,Vikram Singh,Laptop,Electronics,1,54283.52,54283.52,40120.05,40120.05,14163.47,50000.0,Cash,Completed
+SO-00039,2026-04-03,South,Arun Kumar,Keyboard,Accessories,5,1296.49,6482.45,672.57,3362.85,3119.6,50000.0,Credit Card,Completed
+SO-00314,2026-04-04,Central,Rahul Menon,Monitor,Electronics,7,15220.35,106542.45,10493.86,73457.02,33085.43,125000.0,Bank Transfer,Completed
+SO-00413,2026-04-04,North,Rahul Menon,Laptop,Electronics,1,50435.3,50435.3,40110.05,40110.05,10325.25,50000.0,Credit Card,Completed
+SO-00152,2026-04-04,Central,Sneha Iyer,Monitor,Electronics,5,15279.95,76399.75,10223.64,51118.2,25281.55,50000.0,Cash,Pending
+SO-00399,2026-04-04,East,Meera Nair,Desk,Furniture,8,9472.29,75778.32,6891.02,55128.16,20650.16,75000.0,Cash,Completed
+SO-00573,2026-04-05,West,Meera Nair,Headset,Accessories,4,2230.88,8923.52,1237.9,4951.6,3971.92,150000.0,UPI,Completed
+SO-00299,2026-04-06,South,Meera Nair,Mouse,Accessories,3,829.44,2488.32,342.32,1026.96,1461.36,75000.0,UPI,Completed
+SO-00450,2026-04-06,West,Rahul Menon,Monitor,Electronics,4,13477.67,53910.68,10246.42,40985.68,12925.0,50000.0,UPI,Completed
+SO-00534,2026-04-06,North,Karthik Raj,Mouse,Accessories,8,755.75,6046.0,346.53,2772.24,3273.76,150000.0,UPI,Completed
+SO-00481,2026-04-07,North,Priya Sharma,Printer,Electronics,6,11584.02,69504.12,8903.65,53421.9,16082.22,150000.0,Bank Transfer,Completed
+SO-00096,2026-04-07,North,Rahul Menon,Monitor,Electronics,3,13427.16,40281.48,10272.43,30817.29,9464.19,150000.0,Bank Transfer,Pending
+SO-00660,2026-04-07,West,Sneha Iyer,Office Chair,Furniture,8,7196.51,57572.08,4664.94,37319.52,20252.56,125000.0,Bank Transfer,Completed
+SO-00495,2026-04-07,South,Priya Sharma,Monitor,Electronics,3,14297.92,42893.76,10695.12,32085.36,10808.4,75000.0,Credit Card,Completed
+SO-00342,2026-04-08,South,Meera Nair,Laptop,Electronics,1,52044.48,52044.48,41443.15,41443.15,10601.33,125000.0,Bank Transfer,Completed
+SO-00271,2026-04-09,South,Sneha Iyer,Mouse,Accessories,6,706.3,4237.8,339.84,2039.04,2198.76,75000.0,Credit Card,Completed
+SO-00796,2026-04-09,West,Priya Sharma,Printer,Electronics,6,13064.21,78385.26,9257.44,55544.64,22840.62,150000.0,UPI,Completed
+SO-00154,2026-04-09,East,Arun Kumar,Mouse,Accessories,6,817.82,4906.92,351.66,2109.96,2796.96,100000.0,Cash,Completed
+SO-00419,2026-04-10,East,Karthik Raj,Office Chair,Furniture,8,7028.22,56225.76,4586.89,36695.12,19530.64,50000.0,Bank Transfer,Completed
+SO-00638,2026-04-10,West,Karthik Raj,Headset,Accessories,3,2091.24,6273.72,1231.61,3694.83,2578.89,150000.0,UPI,Completed
+SO-00353,2026-04-10,South,Priya Sharma,Router,Networking,1,3569.53,3569.53,2367.1,2367.1,1202.43,50000.0,UPI,Completed
+SO-00263,2026-04-11,West,Sneha Iyer,Monitor,Electronics,6,14410.07,86460.42,10313.48,61880.88,24579.54,100000.0,Cash,Completed
+SO-00307,2026-04-11,East,Rahul Menon,Office Chair,Furniture,2,6691.42,13382.84,4481.03,8962.06,4420.78,150000.0,UPI,Completed
+SO-00190,2026-04-11,North,Vikram Singh,Monitor,Electronics,1,14735.26,14735.26,10759.93,10759.93,3975.33,75000.0,Credit Card,Completed
+SO-00442,2026-04-11,South,Divya Rao,Monitor,Electronics,4,15203.33,60813.32,10860.22,43440.88,17372.44,100000.0,UPI,Completed
+SO-00136,2026-04-12,West,Rahul Menon,Keyboard,Accessories,7,1302.39,9116.73,656.04,4592.28,4524.45,50000.0,Bank Transfer,Completed
+SO-00226,2026-04-13,North,Rahul Menon,Laptop,Electronics,6,49935.96,299615.76,42318.73,253912.38,45703.38,150000.0,Bank Transfer,Completed
+SO-00333,2026-04-14,Central,Rahul Menon,Router,Networking,3,3504.31,10512.93,2427.99,7283.97,3228.96,75000.0,UPI,Cancelled
+SO-00526,2026-04-14,South,Rahul Menon,Office Chair,Furniture,7,7008.35,49058.45,4473.37,31313.59,17744.86,50000.0,Cash,Completed
+SO-00400,2026-04-14,East,Meera Nair,Router,Networking,7,3936.55,27555.85,2433.3,17033.1,10522.75,125000.0,Cash,Completed
+SO-00239,2026-04-14,East,Sneha Iyer,Desk,Furniture,8,9677.66,77421.28,6718.64,53749.12,23672.16,100000.0,UPI,Cancelled
+SO-00088,2026-04-15,East,Priya Sharma,Headset,Accessories,5,2262.64,11313.2,1226.96,6134.8,5178.4,50000.0,Cash,Completed
+SO-00447,2026-04-15,South,Priya Sharma,Printer,Electronics,3,13027.4,39082.2,9113.55,27340.65,11741.55,75000.0,UPI,Completed
+SO-00749,2026-04-15,East,Sneha Iyer,Router,Networking,4,4255.78,17023.12,2365.8,9463.2,7559.92,100000.0,Credit Card,Completed
+SO-00338,2026-04-16,North,Arun Kumar,Headset,Accessories,7,2066.65,14466.55,1291.27,9038.89,5427.66,50000.0,Bank Transfer,Completed
+SO-00368,2026-04-16,East,Karthik Raj,Desk,Furniture,4,10171.58,40686.32,6513.81,26055.24,14631.08,150000.0,UPI,Completed
+SO-00748,2026-04-16,Central,Arun Kumar,Headset,Accessories,5,2173.73,10868.65,1287.74,6438.7,4429.95,50000.0,Bank Transfer,Completed
+SO-00799,2026-04-16,West,Arun Kumar,Office Chair,Furniture,8,7034.59,56276.72,4556.65,36453.2,19823.52,50000.0,Bank Transfer,Completed
+SO-00309,2026-04-16,North,Sneha Iyer,Mouse,Accessories,4,741.81,2967.24,352.58,1410.32,1556.92,75000.0,Bank Transfer,Completed
+SO-00554,2026-04-17,West,Vikram Singh,Router,Networking,8,3857.16,30857.28,2435.23,19481.84,11375.44,50000.0,Credit Card,Completed
+SO-00525,2026-04-17,North,Arun Kumar,Monitor,Electronics,3,14705.76,44117.28,10537.86,31613.58,12503.7,75000.0,Cash,Cancelled
+SO-00595,2026-04-18,North,Sneha Iyer,SSD,Storage,3,5816.05,17448.15,4220.4,12661.2,4786.95,50000.0,UPI,Completed
+SO-00607,2026-04-18,Central,Sneha Iyer,Printer,Electronics,3,13617.08,40851.24,8968.67,26906.01,13945.23,100000.0,Cash,Completed
+SO-00403,2026-04-18,East,Rahul Menon,Keyboard,Accessories,6,1113.59,6681.54,631.79,3790.74,2890.8,125000.0,Bank Transfer,Completed
+SO-00321,2026-04-18,South,Rahul Menon,Router,Networking,1,3546.9,3546.9,2395.75,2395.75,1151.15,75000.0,Cash,Completed
+SO-00167,2026-04-18,West,Sneha Iyer,Headset,Accessories,5,2426.93,12134.65,1262.15,6310.75,5823.9,150000.0,UPI,Completed
+SO-00066,2026-04-19,Central,Arun Kumar,Keyboard,Accessories,2,1203.37,2406.74,644.95,1289.9,1116.84,125000.0,Credit Card,Completed
+SO-00646,2026-04-20,North,Priya Sharma,Desk,Furniture,8,9649.17,77193.36,6877.45,55019.6,22173.76,150000.0,UPI,Completed
+SO-00632,2026-04-20,South,Arun Kumar,Printer,Electronics,1,11834.79,11834.79,8773.85,8773.85,3060.94,100000.0,Bank Transfer,Completed
+SO-00294,2026-04-21,Central,Sneha Iyer,SSD,Storage,4,5756.65,23026.6,4205.78,16823.12,6203.48,150000.0,Credit Card,Completed
+SO-00254,2026-04-21,Central,Sneha Iyer,Monitor,Electronics,5,16104.13,80520.65,10548.14,52740.7,27779.95,125000.0,Credit Card,Completed
+SO-00077,2026-04-21,North,Meera Nair,Router,Networking,6,4163.56,24981.36,2391.68,14350.08,10631.28,125000.0,Bank Transfer,Completed
+SO-00738,2026-04-22,Central,Priya Sharma,Office Chair,Furniture,6,7213.48,43280.88,4494.55,26967.3,16313.58,150000.0,Credit Card,Completed
+SO-00487,2026-04-22,South,Arun Kumar,Monitor,Electronics,6,13635.18,81811.08,10247.88,61487.28,20323.8,150000.0,Credit Card,Completed
+SO-00169,2026-04-22,West,Vikram Singh,Printer,Electronics,7,13269.61,92887.27,9252.91,64770.37,28116.9,75000.0,Cash,Cancelled
+SO-00627,2026-04-23,West,Karthik Raj,Office Chair,Furniture,8,6352.68,50821.44,4507.04,36056.32,14765.12,125000.0,Credit Card,Completed
+SO-00371,2026-04-23,Central,Karthik Raj,Mouse,Accessories,8,833.94,6671.52,345.09,2760.72,3910.8,50000.0,Credit Card,Pending
+SO-00199,2026-04-24,West,Divya Rao,Printer,Electronics,3,11924.5,35773.5,8852.97,26558.91,9214.59,125000.0,Credit Card,Completed
+SO-00197,2026-04-25,North,Divya Rao,Monitor,Electronics,7,15798.73,110591.11,10916.2,76413.4,34177.71,50000.0,Credit Card,Completed
+SO-00268,2026-04-26,West,Sneha Iyer,Router,Networking,8,3990.6,31924.8,2347.47,18779.76,13145.04,75000.0,UPI,Pending
+SO-00139,2026-04-27,East,Priya Sharma,Router,Networking,8,3541.21,28329.68,2364.15,18913.2,9416.48,75000.0,Bank Transfer,Completed
+SO-00044,2026-04-29,Central,Priya Sharma,Headset,Accessories,5,2198.65,10993.25,1236.55,6182.75,4810.5,125000.0,UPI,Pending
+SO-00521,2026-04-30,West,Karthik Raj,Desk,Furniture,5,10389.65,51948.25,6550.43,32752.15,19196.1,150000.0,Credit Card,Completed
+SO-00765,2026-05-01,South,Divya Rao,Keyboard,Accessories,3,1183.87,3551.61,659.31,1977.93,1573.68,75000.0,UPI,Completed
+SO-00194,2026-05-01,East,Divya Rao,Printer,Electronics,6,13667.93,82007.58,9359.26,56155.56,25852.02,150000.0,Cash,Completed
+SO-00746,2026-05-02,West,Karthik Raj,Mouse,Accessories,4,726.68,2906.72,356.55,1426.2,1480.52,75000.0,Bank Transfer,Completed
+SO-00053,2026-05-02,North,Karthik Raj,Keyboard,Accessories,7,1320.61,9244.27,666.34,4664.38,4579.89,75000.0,UPI,Completed
+SO-00301,2026-05-02,South,Rahul Menon,Mouse,Accessories,1,830.56,830.56,361.42,361.42,469.14,50000.0,Bank Transfer,Completed
+SO-00063,2026-05-03,East,Karthik Raj,Keyboard,Accessories,5,1307.86,6539.3,630.72,3153.6,3385.7,100000.0,UPI,Completed
+SO-00628,2026-05-03,West,Arun Kumar,Desk,Furniture,7,9493.08,66451.56,6798.58,47590.06,18861.5,150000.0,Credit Card,Completed
+SO-00630,2026-05-03,Central,Meera Nair,Headset,Accessories,7,2268.45,15879.15,1266.03,8862.21,7016.94,125000.0,Cash,Cancelled
+SO-00393,2026-05-03,Central,Vikram Singh,Desk,Furniture,7,8893.49,62254.43,6912.69,48388.83,13865.6,100000.0,Bank Transfer,Completed
+SO-00201,2026-05-03,East,Priya Sharma,SSD,Storage,8,5877.67,47021.36,4273.25,34186.0,12835.36,150000.0,Credit Card,Completed
+SO-00022,2026-05-04,West,Meera Nair,Desk,Furniture,8,10631.38,85051.04,6861.12,54888.96,30162.08,50000.0,Bank Transfer,Completed
+SO-00332,2026-05-04,Central,Karthik Raj,Monitor,Electronics,8,13470.15,107761.2,10734.83,85878.64,21882.56,75000.0,Cash,Completed
+SO-00068,2026-05-04,West,Meera Nair,Monitor,Electronics,8,15062.11,120496.88,10277.63,82221.04,38275.84,50000.0,UPI,Completed
+SO-00498,2026-05-05,Central,Karthik Raj,Office Chair,Furniture,8,7013.29,56106.32,4428.84,35430.72,20675.6,150000.0,Cash,Completed
+SO-00576,2026-05-05,East,Karthik Raj,Desk,Furniture,4,9267.63,37070.52,6671.0,26684.0,10386.52,75000.0,UPI,Completed
+SO-00374,2026-05-05,Central,Karthik Raj,Keyboard,Accessories,7,1151.61,8061.27,663.11,4641.77,3419.5,75000.0,Cash,Completed
+SO-00770,2026-05-06,East,Karthik Raj,Headset,Accessories,2,2152.16,4304.32,1256.82,2513.64,1790.68,150000.0,Credit Card,Completed
+SO-00634,2026-05-07,Central,Arun Kumar,Printer,Electronics,2,11755.91,23511.82,8859.18,17718.36,5793.46,50000.0,Bank Transfer,Completed
+SO-00379,2026-05-07,South,Sneha Iyer,Headset,Accessories,5,2229.6,11148.0,1266.25,6331.25,4816.75,100000.0,Credit Card,Completed
+SO-00188,2026-05-08,West,Rahul Menon,Monitor,Electronics,8,15545.58,124364.64,10705.5,85644.0,38720.64,125000.0,Credit Card,Completed
+SO-00614,2026-05-09,South,Meera Nair,Laptop,Electronics,2,52527.21,105054.42,40830.38,81660.76,23393.66,50000.0,Credit Card,Completed
+SO-00758,2026-05-09,North,Karthik Raj,Keyboard,Accessories,5,1340.12,6700.6,654.68,3273.4,3427.2,100000.0,Cash,Completed
+SO-00094,2026-05-10,South,Priya Sharma,Keyboard,Accessories,4,1231.14,4924.56,654.91,2619.64,2304.92,75000.0,UPI,Completed
+SO-00552,2026-05-12,West,Vikram Singh,Printer,Electronics,3,13175.23,39525.69,9006.59,27019.77,12505.92,50000.0,Cash,Completed
+SO-00440,2026-05-13,South,Priya Sharma,Monitor,Electronics,8,15387.69,123101.52,10639.07,85112.56,37988.96,100000.0,Bank Transfer,Completed
+SO-00585,2026-05-15,East,Karthik Raj,Monitor,Electronics,3,15278.63,45835.89,10782.49,32347.47,13488.42,125000.0,Cash,Pending
+SO-00027,2026-05-15,North,Arun Kumar,Monitor,Electronics,3,14761.57,44284.71,10616.04,31848.12,12436.59,75000.0,UPI,Completed
+SO-00164,2026-05-16,South,Karthik Raj,Router,Networking,6,3822.06,22932.36,2400.42,14402.52,8529.84,75000.0,Cash,Completed
+SO-00687,2026-05-16,West,Arun Kumar,Printer,Electronics,4,12246.36,48985.44,9210.81,36843.24,12142.2,100000.0,Credit Card,Completed
+SO-00163,2026-05-17,East,Meera Nair,Monitor,Electronics,4,15686.01,62744.04,10901.2,43604.8,19139.24,150000.0,Cash,Completed
+SO-00144,2026-05-17,North,Rahul Menon,Printer,Electronics,5,13991.69,69958.45,8757.83,43789.15,26169.3,100000.0,Cash,Completed
+SO-00065,2026-05-18,East,Vikram Singh,SSD,Storage,8,6152.3,49218.4,4313.07,34504.56,14713.84,50000.0,Bank Transfer,Completed
+SO-00373,2026-05-18,South,Sneha Iyer,Router,Networking,8,3974.92,31799.36,2415.52,19324.16,12475.2,125000.0,UPI,Completed
+SO-00496,2026-05-18,South,Karthik Raj,Laptop,Electronics,8,48217.58,385740.64,42224.32,337794.56,47946.08,125000.0,Credit Card,Completed
+SO-00248,2026-05-19,East,Priya Sharma,Office Chair,Furniture,4,7274.88,29099.52,4470.07,17880.28,11219.24,100000.0,UPI,Completed
+SO-00275,2026-05-20,East,Priya Sharma,SSD,Storage,8,5756.51,46052.08,4204.81,33638.48,12413.6,125000.0,Credit Card,Completed
+SO-00425,2026-05-20,North,Divya Rao,Printer,Electronics,3,12545.69,37637.07,8934.38,26803.14,10833.93,125000.0,Cash,Completed
+SO-00624,2026-05-20,West,Arun Kumar,Headset,Accessories,6,2374.11,14244.66,1246.67,7480.02,6764.64,50000.0,Credit Card,Completed
+SO-00464,2026-05-20,Central,Sneha Iyer,Printer,Electronics,1,12768.09,12768.09,9320.32,9320.32,3447.77,150000.0,UPI,Completed
+SO-00732,2026-05-20,East,Sneha Iyer,Monitor,Electronics,3,15513.83,46541.49,10285.57,30856.71,15684.78,150000.0,UPI,Completed
+SO-00165,2026-05-20,East,Divya Rao,Office Chair,Furniture,8,6310.94,50487.52,4587.33,36698.64,13788.88,75000.0,UPI,Completed
+SO-00572,2026-05-20,West,Sneha Iyer,Keyboard,Accessories,3,1182.68,3548.04,673.07,2019.21,1528.83,100000.0,Bank Transfer,Completed
+SO-00777,2026-05-22,East,Priya Sharma,Laptop,Electronics,5,53556.19,267780.95,41499.58,207497.9,60283.05,125000.0,UPI,Completed
+SO-00500,2026-05-23,North,Meera Nair,Keyboard,Accessories,6,1326.46,7958.76,633.9,3803.4,4155.36,100000.0,Bank Transfer,Completed
+SO-00547,2026-05-24,North,Meera Nair,Mouse,Accessories,3,775.73,2327.19,346.31,1038.93,1288.26,50000.0,UPI,Completed
+SO-00238,2026-05-25,East,Karthik Raj,SSD,Storage,5,6450.48,32252.4,4290.83,21454.15,10798.25,125000.0,Credit Card,Completed
+SO-00795,2026-05-25,South,Arun Kumar,Printer,Electronics,6,13333.73,80002.38,8960.81,53764.86,26237.52,150000.0,Credit Card,Completed
+SO-00005,2026-05-25,South,Arun Kumar,Router,Networking,5,4105.13,20525.65,2368.08,11840.4,8685.25,125000.0,Cash,Completed
+SO-00633,2026-05-25,Central,Arun Kumar,SSD,Storage,5,6740.5,33702.5,4156.26,20781.3,12921.2,50000.0,Cash,Completed
+SO-00621,2026-05-25,East,Divya Rao,Headset,Accessories,8,2375.21,19001.68,1290.12,10320.96,8680.72,125000.0,UPI,Completed
+SO-00473,2026-05-25,East,Divya Rao,Monitor,Electronics,5,13629.8,68149.0,10305.73,51528.65,16620.35,75000.0,Credit Card,Completed
+SO-00407,2026-05-25,North,Vikram Singh,SSD,Storage,6,6039.38,36236.28,4183.28,25099.68,11136.6,75000.0,Credit Card,Completed
+SO-00435,2026-05-25,South,Arun Kumar,Laptop,Electronics,1,55893.95,55893.95,41463.26,41463.26,14430.69,125000.0,Cash,Completed
+SO-00091,2026-05-26,North,Sneha Iyer,Mouse,Accessories,3,816.97,2450.91,343.9,1031.7,1419.21,50000.0,UPI,Completed
+SO-00155,2026-05-26,North,Rahul Menon,SSD,Storage,3,6793.67,20381.01,4183.68,12551.04,7829.97,125000.0,UPI,Completed
+SO-00354,2026-05-26,Central,Rahul Menon,SSD,Storage,5,5970.76,29853.8,4121.98,20609.9,9243.9,125000.0,Bank Transfer,Completed
+SO-00140,2026-05-26,East,Priya Sharma,Laptop,Electronics,2,48871.23,97742.46,40364.05,80728.1,17014.36,50000.0,UPI,Completed
+SO-00082,2026-05-27,North,Rahul Menon,Mouse,Accessories,4,709.67,2838.68,343.49,1373.96,1464.72,50000.0,Cash,Completed
+SO-00121,2026-05-27,North,Sneha Iyer,Keyboard,Accessories,6,1130.84,6785.04,668.38,4010.28,2774.76,100000.0,Bank Transfer,Completed
+SO-00298,2026-05-27,South,Vikram Singh,Desk,Furniture,7,9010.0,63070.0,6745.91,47221.37,15848.63,75000.0,Bank Transfer,Completed
+SO-00004,2026-05-27,North,Arun Kumar,Router,Networking,2,4188.09,8376.18,2438.25,4876.5,3499.68,50000.0,UPI,Completed
+SO-00756,2026-05-27,East,Meera Nair,Desk,Furniture,7,9936.6,69556.2,6868.37,48078.59,21477.61,125000.0,UPI,Completed
+SO-00800,2026-05-28,West,Vikram Singh,Monitor,Electronics,8,16165.24,129321.92,10510.64,84085.12,45236.8,75000.0,Bank Transfer,Completed
+SO-00285,2026-05-28,East,Rahul Menon,Keyboard,Accessories,5,1274.49,6372.45,662.97,3314.85,3057.6,100000.0,UPI,Cancelled
+SO-00689,2026-05-29,West,Meera Nair,Router,Networking,2,3914.58,7829.16,2457.46,4914.92,2914.24,150000.0,Credit Card,Completed
+SO-00030,2026-05-29,North,Vikram Singh,Printer,Electronics,7,12761.98,89333.86,9303.02,65121.14,24212.72,75000.0,Credit Card,Completed
+SO-00047,2026-05-29,North,Arun Kumar,Office Chair,Furniture,8,6931.81,55454.48,4407.33,35258.64,20195.84,75000.0,UPI,Completed
+SO-00267,2026-05-30,South,Vikram Singh,Monitor,Electronics,3,14311.64,42934.92,10806.59,32419.77,10515.15,50000.0,Credit Card,Completed
+SO-00219,2026-05-30,West,Divya Rao,Printer,Electronics,8,12210.13,97681.04,9226.31,73810.48,23870.56,100000.0,Cash,Completed
+SO-00186,2026-05-30,South,Divya Rao,Mouse,Accessories,2,719.79,1439.58,354.86,709.72,729.86,125000.0,Credit Card,Completed
+SO-00031,2026-05-31,Central,Divya Rao,Desk,Furniture,4,9749.68,38998.72,6548.24,26192.96,12805.76,125000.0,Bank Transfer,Completed
+SO-00214,2026-05-31,North,Meera Nair,Laptop,Electronics,8,53325.56,426604.48,41907.49,335259.92,91344.56,125000.0,Credit Card,Completed
+SO-00020,2026-05-31,Central,Arun Kumar,Desk,Furniture,3,9068.69,27206.07,6646.22,19938.66,7267.41,100000.0,Cash,Completed
+SO-00506,2026-06-01,West,Arun Kumar,Headset,Accessories,5,2269.34,11346.7,1298.65,6493.25,4853.45,50000.0,Bank Transfer,Completed
+SO-00792,2026-06-01,North,Meera Nair,Laptop,Electronics,8,52866.68,422933.44,42336.61,338692.88,84240.56,50000.0,UPI,Completed
+SO-00205,2026-06-02,North,Priya Sharma,Monitor,Electronics,4,15506.52,62026.08,10458.08,41832.32,20193.76,100000.0,Credit Card,Completed
+SO-00222,2026-06-02,East,Divya Rao,Office Chair,Furniture,3,7432.54,22297.62,4374.73,13124.19,9173.43,150000.0,UPI,Completed
+SO-00537,2026-06-02,East,Karthik Raj,Office Chair,Furniture,3,6473.24,19419.72,4465.98,13397.94,6021.78,75000.0,Credit Card,Cancelled
+SO-00335,2026-06-03,Central,Rahul Menon,Mouse,Accessories,7,727.09,5089.63,353.12,2471.84,2617.79,100000.0,Cash,Completed
+SO-00798,2026-06-03,South,Arun Kumar,Desk,Furniture,1,10020.39,10020.39,6524.46,6524.46,3495.93,125000.0,Bank Transfer,Completed
+SO-00647,2026-06-03,Central,Arun Kumar,Desk,Furniture,4,10367.8,41471.2,6634.59,26538.36,14932.84,150000.0,Credit Card,Completed
+SO-00114,2026-06-03,Central,Divya Rao,Office Chair,Furniture,6,6710.39,40262.34,4441.92,26651.52,13610.82,75000.0,Cash,Pending
+SO-00176,2026-06-04,North,Rahul Menon,Desk,Furniture,7,9913.8,69396.6,6904.28,48329.96,21066.64,50000.0,UPI,Pending
+SO-00231,2026-06-04,West,Priya Sharma,Laptop,Electronics,2,56124.35,112248.7,40518.22,81036.44,31212.26,125000.0,Cash,Completed
+SO-00073,2026-06-04,South,Vikram Singh,Desk,Furniture,4,10027.48,40109.92,6839.39,27357.56,12752.36,125000.0,Cash,Completed
+SO-00612,2026-06-04,West,Sneha Iyer,Printer,Electronics,3,13238.04,39714.12,9303.36,27910.08,11804.04,100000.0,Bank Transfer,Completed
+SO-00485,2026-06-04,East,Karthik Raj,Laptop,Electronics,6,48332.58,289995.48,39947.61,239685.66,50309.82,75000.0,UPI,Completed
+SO-00054,2026-06-05,North,Arun Kumar,Office Chair,Furniture,6,7555.28,45331.68,4526.51,27159.06,18172.62,150000.0,Cash,Completed
+SO-00710,2026-06-05,Central,Karthik Raj,Printer,Electronics,4,13675.24,54700.96,9285.71,37142.84,17558.12,100000.0,UPI,Completed
+SO-00070,2026-06-06,North,Karthik Raj,Mouse,Accessories,2,824.6,1649.2,361.07,722.14,927.06,50000.0,Credit Card,Completed
+SO-00474,2026-06-06,West,Divya Rao,Keyboard,Accessories,3,1181.3,3543.9,671.37,2014.11,1529.79,125000.0,Credit Card,Completed
+SO-00367,2026-06-06,East,Sneha Iyer,Office Chair,Furniture,1,6809.32,6809.32,4661.89,4661.89,2147.43,150000.0,Bank Transfer,Pending
+SO-00277,2026-06-06,West,Divya Rao,Monitor,Electronics,8,14717.14,117737.12,10281.23,82249.84,35487.28,150000.0,Credit Card,Completed
+SO-00109,2026-06-07,Central,Rahul Menon,SSD,Storage,7,6009.88,42069.16,4270.35,29892.45,12176.71,125000.0,UPI,Completed
+SO-00124,2026-06-07,West,Vikram Singh,Keyboard,Accessories,1,1265.34,1265.34,646.58,646.58,618.76,150000.0,Cash,Completed
+SO-00290,2026-06-08,North,Vikram Singh,Laptop,Electronics,5,53370.97,266854.85,40672.85,203364.25,63490.6,125000.0,Cash,Completed
+SO-00709,2026-06-08,East,Priya Sharma,Headset,Accessories,3,2228.03,6684.09,1286.39,3859.17,2824.92,125000.0,UPI,Completed
+SO-00519,2026-06-08,North,Divya Rao,Printer,Electronics,6,12195.19,73171.14,9334.22,56005.32,17165.82,75000.0,Cash,Completed
+SO-00076,2026-06-08,South,Priya Sharma,Keyboard,Accessories,2,1151.89,2303.78,669.58,1339.16,964.62,75000.0,Credit Card,Pending
+SO-00622,2026-06-09,West,Meera Nair,Laptop,Electronics,5,52824.44,264122.2,42061.5,210307.5,53814.7,125000.0,Bank Transfer,Pending
+SO-00785,2026-06-09,East,Karthik Raj,Headset,Accessories,7,2222.24,15555.68,1226.91,8588.37,6967.31,125000.0,Cash,Completed
+SO-00768,2026-06-10,West,Vikram Singh,Keyboard,Accessories,7,1143.99,8007.93,632.5,4427.5,3580.43,125000.0,Bank Transfer,Completed
+SO-00644,2026-06-10,East,Rahul Menon,Desk,Furniture,8,9270.12,74160.96,6948.85,55590.8,18570.16,100000.0,Cash,Pending
+SO-00276,2026-06-11,East,Rahul Menon,Laptop,Electronics,8,48008.8,384070.4,41068.7,328549.6,55520.8,50000.0,Credit Card,Completed
+SO-00282,2026-06-12,West,Rahul Menon,Desk,Furniture,3,9402.84,28208.52,6835.16,20505.48,7703.04,50000.0,Cash,Completed
+SO-00651,2026-06-13,West,Arun Kumar,Router,Networking,4,4038.53,16154.12,2495.55,9982.2,6171.92,75000.0,UPI,Completed
+SO-00284,2026-06-13,South,Vikram Singh,Desk,Furniture,1,9193.09,9193.09,6849.39,6849.39,2343.7,150000.0,Cash,Completed
+SO-00729,2026-06-13,West,Arun Kumar,Headset,Accessories,2,2336.14,4672.28,1268.86,2537.72,2134.56,50000.0,Credit Card,Completed
+SO-00444,2026-06-13,North,Priya Sharma,Router,Networking,2,3701.12,7402.24,2428.43,4856.86,2545.38,50000.0,Cash,Completed
+SO-00718,2026-06-14,Central,Arun Kumar,Headset,Accessories,3,2188.38,6565.14,1224.22,3672.66,2892.48,100000.0,Credit Card,Completed
+SO-00252,2026-06-14,North,Arun Kumar,Printer,Electronics,4,11679.49,46717.96,9235.73,36942.92,9775.04,100000.0,UPI,Pending
+SO-00563,2026-06-14,East,Meera Nair,Office Chair,Furniture,6,7368.23,44209.38,4614.61,27687.66,16521.72,125000.0,UPI,Completed
+SO-00235,2026-06-14,North,Sneha Iyer,Printer,Electronics,6,13206.47,79238.82,8776.66,52659.96,26578.86,100000.0,UPI,Completed
+SO-00185,2026-06-15,East,Priya Sharma,Printer,Electronics,7,12764.41,89350.87,9194.04,64358.28,24992.59,100000.0,Bank Transfer,Completed
+SO-00203,2026-06-15,West,Arun Kumar,Printer,Electronics,7,12445.8,87120.6,9256.13,64792.91,22327.69,100000.0,Bank Transfer,Completed
+SO-00453,2026-06-16,North,Priya Sharma,Mouse,Accessories,6,788.47,4730.82,350.56,2103.36,2627.46,125000.0,Bank Transfer,Completed
+SO-00405,2026-06-16,Central,Vikram Singh,SSD,Storage,8,6620.45,52963.6,4210.77,33686.16,19277.44,100000.0,Bank Transfer,Completed
+SO-00055,2026-06-16,Central,Sneha Iyer,Headset,Accessories,1,2042.07,2042.07,1234.03,1234.03,808.04,75000.0,Bank Transfer,Completed
+SO-00183,2026-06-16,North,Vikram Singh,Headset,Accessories,6,2367.97,14207.82,1249.96,7499.76,6708.06,125000.0,Bank Transfer,Completed
+SO-00021,2026-06-17,West,Arun Kumar,Headset,Accessories,7,2187.8,15314.6,1225.94,8581.58,6733.02,100000.0,Credit Card,Completed
+SO-00180,2026-06-17,North,Sneha Iyer,Desk,Furniture,5,9705.57,48527.85,6703.8,33519.0,15008.85,100000.0,Credit Card,Cancelled
+SO-00406,2026-06-17,West,Meera Nair,Monitor,Electronics,2,14648.52,29297.04,10525.16,21050.32,8246.72,75000.0,Bank Transfer,Completed
+SO-00115,2026-06-18,North,Sneha Iyer,SSD,Storage,8,6627.79,53022.32,4298.81,34390.48,18631.84,125000.0,Credit Card,Completed
+SO-00629,2026-06-18,South,Divya Rao,Mouse,Accessories,5,758.93,3794.65,363.07,1815.35,1979.3,75000.0,Credit Card,Completed
+SO-00556,2026-06-18,Central,Priya Sharma,Desk,Furniture,8,10463.11,83704.88,6767.98,54143.84,29561.04,125000.0,Cash,Completed
+SO-00159,2026-06-18,North,Rahul Menon,Monitor,Electronics,4,13683.36,54733.44,10769.14,43076.56,11656.88,125000.0,Credit Card,Completed
+SO-00667,2026-06-18,West,Vikram Singh,Printer,Electronics,2,13391.29,26782.58,8828.92,17657.84,9124.74,125000.0,Bank Transfer,Completed
+SO-00445,2026-06-19,North,Meera Nair,Mouse,Accessories,3,756.9,2270.7,349.54,1048.62,1222.08,50000.0,Credit Card,Completed
+SO-00420,2026-06-19,Central,Arun Kumar,Monitor,Electronics,4,13789.46,55157.84,10364.43,41457.72,13700.12,75000.0,Bank Transfer,Completed
+SO-00608,2026-06-21,West,Priya Sharma,Printer,Electronics,2,13811.63,27623.26,9032.75,18065.5,9557.76,75000.0,Credit Card,Completed
+SO-00017,2026-06-21,Central,Meera Nair,Monitor,Electronics,4,15155.44,60621.76,10450.08,41800.32,18821.44,100000.0,Cash,Completed
+SO-00344,2026-06-22,South,Arun Kumar,Monitor,Electronics,3,14869.46,44608.38,10826.65,32479.95,12128.43,75000.0,Bank Transfer,Completed
+SO-00717,2026-06-22,East,Divya Rao,Office Chair,Furniture,4,6906.75,27627.0,4530.35,18121.4,9505.6,150000.0,Credit Card,Completed
+SO-00549,2026-06-22,West,Arun Kumar,Printer,Electronics,5,12453.53,62267.65,8754.51,43772.55,18495.1,125000.0,Bank Transfer,Completed
+SO-00296,2026-06-23,West,Rahul Menon,Laptop,Electronics,4,50516.67,202066.68,41212.69,164850.76,37215.92,125000.0,Bank Transfer,Completed
+SO-00701,2026-06-23,South,Meera Nair,Office Chair,Furniture,5,7511.3,37556.5,4675.78,23378.9,14177.6,125000.0,Credit Card,Completed
+SO-00366,2026-06-23,Central,Rahul Menon,Router,Networking,7,4174.78,29223.46,2437.63,17063.41,12160.05,125000.0,Cash,Completed
+SO-00449,2026-06-24,North,Vikram Singh,Headset,Accessories,5,2428.4,12142.0,1289.05,6445.25,5696.75,75000.0,Cash,Pending
+SO-00679,2026-06-24,North,Meera Nair,SSD,Storage,8,5995.99,47967.92,4340.25,34722.0,13245.92,50000.0,UPI,Completed
+SO-00578,2026-06-24,South,Karthik Raj,Router,Networking,6,3757.22,22543.32,2487.47,14924.82,7618.5,50000.0,Credit Card,Completed
+SO-00712,2026-06-24,West,Priya Sharma,Printer,Electronics,7,12350.86,86456.02,9281.19,64968.33,21487.69,100000.0,Credit Card,Completed
+SO-00011,2026-06-25,East,Karthik Raj,Router,Networking,5,3606.3,18031.5,2486.93,12434.65,5596.85,100000.0,Bank Transfer,Completed
+SO-00747,2026-06-27,East,Priya Sharma,Headset,Accessories,2,2323.39,4646.78,1246.41,2492.82,2153.96,150000.0,Bank Transfer,Completed
+SO-00488,2026-06-27,Central,Sneha Iyer,Headset,Accessories,6,2376.59,14259.54,1265.38,7592.28,6667.26,50000.0,Cash,Completed
+SO-00507,2026-06-27,South,Rahul Menon,SSD,Storage,3,6103.7,18311.1,4076.08,12228.24,6082.86,125000.0,UPI,Completed
+SO-00656,2026-06-27,North,Vikram Singh,SSD,Storage,1,6869.25,6869.25,4093.88,4093.88,2775.37,125000.0,UPI,Completed
+SO-00351,2026-06-28,West,Rahul Menon,Monitor,Electronics,1,15320.74,15320.74,10883.61,10883.61,4437.13,150000.0,UPI,Completed
+SO-00648,2026-06-28,Central,Divya Rao,Monitor,Electronics,5,13716.3,68581.5,10844.01,54220.05,14361.45,150000.0,UPI,Completed
+SO-00606,2026-06-29,Central,Arun Kumar,Mouse,Accessories,5,743.26,3716.3,355.19,1775.95,1940.35,50000.0,Credit Card,Completed
+SO-00561,2026-06-29,Central,Arun Kumar,Monitor,Electronics,8,14288.07,114304.56,10249.97,81999.76,32304.8,100000.0,Cash,Completed
+SO-00539,2026-06-30,East,Karthik Raj,SSD,Storage,6,5939.31,35635.86,4105.28,24631.68,11004.18,125000.0,Credit Card,Cancelled
+SO-00789,2026-07-01,West,Priya Sharma,Headset,Accessories,8,2453.7,19629.6,1238.72,9909.76,9719.84,75000.0,Credit Card,Completed
+SO-00289,2026-07-01,East,Divya Rao,Mouse,Accessories,1,693.78,693.78,344.45,344.45,349.33,75000.0,Cash,Completed
+SO-00305,2026-07-01,East,Arun Kumar,Desk,Furniture,8,9221.28,73770.24,6829.77,54638.16,19132.08,50000.0,Bank Transfer,Completed
+SO-00331,2026-07-02,North,Arun Kumar,SSD,Storage,7,5998.54,41989.78,4118.28,28827.96,13161.82,75000.0,Cash,Completed
+SO-00057,2026-07-02,North,Arun Kumar,Office Chair,Furniture,2,6666.82,13333.64,4489.15,8978.3,4355.34,75000.0,UPI,Completed
+SO-00229,2026-07-02,North,Meera Nair,Laptop,Electronics,2,56443.45,112886.9,41435.29,82870.58,30016.32,100000.0,Cash,Completed
+SO-00295,2026-07-02,West,Rahul Menon,Laptop,Electronics,8,50651.55,405212.4,42335.04,338680.32,66532.08,125000.0,Bank Transfer,Completed
+SO-00029,2026-07-02,South,Sneha Iyer,Headset,Accessories,3,2261.39,6784.17,1242.11,3726.33,3057.84,100000.0,Cash,Completed
+SO-00655,2026-07-04,South,Vikram Singh,Router,Networking,2,3914.73,7829.46,2337.88,4675.76,3153.7,75000.0,Cash,Completed
+SO-00132,2026-07-04,North,Sneha Iyer,Laptop,Electronics,4,58140.04,232560.16,40163.8,160655.2,71904.96,150000.0,Credit Card,Completed
+SO-00762,2026-07-04,East,Meera Nair,Laptop,Electronics,3,51149.81,153449.43,39859.42,119578.26,33871.17,150000.0,UPI,Completed
+SO-00456,2026-07-05,South,Meera Nair,Monitor,Electronics,4,15953.21,63812.84,10257.26,41029.04,22783.8,100000.0,Cash,Completed
+SO-00034,2026-07-05,West,Divya Rao,Headset,Accessories,8,2296.96,18375.68,1254.28,10034.24,8341.44,100000.0,Bank Transfer,Completed
+SO-00113,2026-07-05,Central,Karthik Raj,Mouse,Accessories,4,830.39,3321.56,360.42,1441.68,1879.88,125000.0,Credit Card,Completed
+SO-00755,2026-07-05,South,Meera Nair,Printer,Electronics,4,12353.38,49413.52,8866.15,35464.6,13948.92,75000.0,Credit Card,Completed
+SO-00330,2026-07-05,East,Priya Sharma,Router,Networking,3,3609.96,10829.88,2474.51,7423.53,3406.35,100000.0,Bank Transfer,Completed
+SO-00308,2026-07-05,West,Rahul Menon,Office Chair,Furniture,3,6602.19,19806.57,4486.57,13459.71,6346.86,75000.0,Bank Transfer,Completed
+SO-00158,2026-07-06,Central,Sneha Iyer,Desk,Furniture,4,9812.35,39249.4,6959.63,27838.52,11410.88,150000.0,Credit Card,Completed
+SO-00134,2026-07-06,South,Vikram Singh,SSD,Storage,3,6615.06,19845.18,4240.53,12721.59,7123.59,75000.0,Bank Transfer,Completed
+SO-00079,2026-07-08,South,Divya Rao,Desk,Furniture,1,9128.35,9128.35,6847.75,6847.75,2280.6,150000.0,Credit Card,Completed
+SO-00706,2026-07-08,West,Meera Nair,Mouse,Accessories,3,757.08,2271.24,347.49,1042.47,1228.77,150000.0,UPI,Completed
+SO-00126,2026-07-08,South,Karthik Raj,Keyboard,Accessories,2,1314.98,2629.96,634.87,1269.74,1360.22,75000.0,UPI,Completed
+SO-00131,2026-07-08,North,Priya Sharma,Printer,Electronics,7,11797.28,82580.96,8784.17,61489.19,21091.77,50000.0,Cash,Completed
+SO-00437,2026-07-09,South,Sneha Iyer,Headset,Accessories,8,2064.29,16514.32,1241.04,9928.32,6586.0,75000.0,Bank Transfer,Completed
+SO-00116,2026-07-09,East,Karthik Raj,Printer,Electronics,2,13112.05,26224.1,8912.27,17824.54,8399.56,75000.0,Credit Card,Completed
+SO-00570,2026-07-10,North,Meera Nair,Headset,Accessories,4,2195.71,8782.84,1249.93,4999.72,3783.12,150000.0,Cash,Completed
+SO-00288,2026-07-10,Central,Rahul Menon,Mouse,Accessories,3,718.94,2156.82,348.78,1046.34,1110.48,75000.0,Credit Card,Completed
+SO-00708,2026-07-11,West,Divya Rao,Laptop,Electronics,4,48245.17,192980.68,40553.34,162213.36,30767.32,50000.0,UPI,Cancelled
+SO-00129,2026-07-11,East,Rahul Menon,Office Chair,Furniture,7,6382.15,44675.05,4489.26,31424.82,13250.23,75000.0,Cash,Completed
+SO-00535,2026-07-12,West,Priya Sharma,Office Chair,Furniture,8,6261.44,50091.52,4410.11,35280.88,14810.64,75000.0,UPI,Completed
+SO-00228,2026-07-13,North,Divya Rao,Keyboard,Accessories,2,1125.6,2251.2,635.97,1271.94,979.26,50000.0,UPI,Completed
+SO-00677,2026-07-13,West,Sneha Iyer,Printer,Electronics,2,12960.16,25920.32,8758.31,17516.62,8403.7,125000.0,Credit Card,Completed
+SO-00597,2026-07-13,South,Arun Kumar,SSD,Storage,1,5876.85,5876.85,4219.08,4219.08,1657.77,100000.0,Credit Card,Completed
+SO-00266,2026-07-14,East,Sneha Iyer,Office Chair,Furniture,1,7172.91,7172.91,4472.02,4472.02,2700.89,125000.0,Cash,Completed
+SO-00424,2026-07-14,North,Vikram Singh,SSD,Storage,2,5717.87,11435.74,4364.07,8728.14,2707.6,150000.0,UPI,Completed
+SO-00242,2026-07-15,North,Priya Sharma,Monitor,Electronics,3,15200.53,45601.59,10488.01,31464.03,14137.56,75000.0,Cash,Completed
+SO-00260,2026-07-16,North,Vikram Singh,Monitor,Electronics,8,16155.06,129240.48,10589.49,84715.92,44524.56,50000.0,Bank Transfer,Completed
+SO-00786,2026-07-16,North,Arun Kumar,Mouse,Accessories,2,781.82,1563.64,357.96,715.92,847.72,50000.0,Cash,Pending
+SO-00270,2026-07-17,West,Karthik Raj,Printer,Electronics,4,12804.69,51218.76,8906.17,35624.68,15594.08,75000.0,Credit Card,Completed
+SO-00698,2026-07-17,North,Karthik Raj,SSD,Storage,7,6920.77,48445.39,4271.57,29900.99,18544.4,100000.0,Cash,Completed
+SO-00548,2026-07-17,East,Rahul Menon,SSD,Storage,4,6307.94,25231.76,4128.23,16512.92,8718.84,75000.0,Cash,Completed
+SO-00520,2026-07-18,North,Karthik Raj,Office Chair,Furniture,8,7283.31,58266.48,4556.97,36455.76,21810.72,150000.0,Cash,Completed
+SO-00688,2026-07-18,North,Meera Nair,SSD,Storage,7,6758.7,47310.9,4289.6,30027.2,17283.7,150000.0,Bank Transfer,Completed
+SO-00455,2026-07-19,West,Meera Nair,Laptop,Electronics,2,49847.28,99694.56,41324.79,82649.58,17044.98,125000.0,Cash,Completed
+SO-00468,2026-07-19,North,Arun Kumar,Router,Networking,8,3989.54,31916.32,2483.94,19871.52,12044.8,75000.0,UPI,Completed
+SO-00665,2026-07-19,Central,Meera Nair,Monitor,Electronics,7,15994.3,111960.1,10407.89,72855.23,39104.87,50000.0,Bank Transfer,Completed
+SO-00531,2026-07-19,South,Divya Rao,Laptop,Electronics,7,56077.04,392539.28,40922.88,286460.16,106079.12,150000.0,Cash,Completed
+SO-00394,2026-07-20,West,Arun Kumar,Desk,Furniture,6,9737.68,58426.08,6805.16,40830.96,17595.12,100000.0,Credit Card,Pending
+SO-00720,2026-07-20,North,Karthik Raj,Office Chair,Furniture,5,6519.56,32597.8,4473.6,22368.0,10229.8,75000.0,UPI,Completed
+SO-00137,2026-07-21,South,Arun Kumar,Monitor,Electronics,3,14975.88,44927.64,10682.34,32047.02,12880.62,50000.0,UPI,Completed
+SO-00494,2026-07-21,South,Karthik Raj,Desk,Furniture,6,10007.23,60043.38,6648.17,39889.02,20154.36,150000.0,Bank Transfer,Completed
+SO-00625,2026-07-21,West,Sneha Iyer,Desk,Furniture,4,9224.9,36899.6,6513.65,26054.6,10845.0,50000.0,Credit Card,Completed
+SO-00490,2026-07-22,Central,Rahul Menon,Office Chair,Furniture,3,6733.84,20201.52,4530.27,13590.81,6610.71,150000.0,Bank Transfer,Pending
+SO-00193,2026-07-22,North,Divya Rao,Headset,Accessories,3,2186.48,6559.44,1233.15,3699.45,2859.99,75000.0,Credit Card,Completed
+SO-00767,2026-07-24,South,Priya Sharma,SSD,Storage,2,6288.22,12576.44,4177.84,8355.68,4220.76,100000.0,Bank Transfer,Completed
+SO-00269,2026-07-24,East,Priya Sharma,Keyboard,Accessories,2,1269.01,2538.02,632.66,1265.32,1272.7,75000.0,Credit Card,Completed
+SO-00672,2026-07-25,Central,Rahul Menon,Desk,Furniture,2,9002.4,18004.8,6610.09,13220.18,4784.62,150000.0,Cash,Completed
+SO-00702,2026-07-25,North,Vikram Singh,SSD,Storage,7,5974.07,41818.49,4105.28,28736.96,13081.53,100000.0,Credit Card,Cancelled
+SO-00601,2026-07-25,South,Karthik Raj,Printer,Electronics,6,12392.79,74356.74,9266.68,55600.08,18756.66,100000.0,UPI,Completed
+SO-00323,2026-07-25,South,Vikram Singh,Mouse,Accessories,7,710.79,4975.53,350.0,2450.0,2525.53,150000.0,Credit Card,Completed
+SO-00675,2026-07-27,South,Karthik Raj,Desk,Furniture,1,9610.31,9610.31,6677.85,6677.85,2932.46,125000.0,UPI,Completed
+SO-00343,2026-07-27,North,Karthik Raj,Monitor,Electronics,6,15631.71,93790.26,10644.2,63865.2,29925.06,125000.0,UPI,Completed
+SO-00240,2026-07-29,South,Vikram Singh,Office Chair,Furniture,2,6385.46,12770.92,4365.18,8730.36,4040.56,100000.0,Bank Transfer,Completed
+SO-00599,2026-07-29,West,Arun Kumar,Laptop,Electronics,8,58201.16,465609.28,42581.51,340652.08,124957.2,150000.0,Credit Card,Completed
+SO-00245,2026-07-30,South,Karthik Raj,Mouse,Accessories,6,819.0,4914.0,362.36,2174.16,2739.84,125000.0,Cash,Completed
+SO-00040,2026-07-30,West,Vikram Singh,SSD,Storage,1,5839.51,5839.51,4272.54,4272.54,1566.97,50000.0,Cash,Completed
+SO-00085,2026-07-30,South,Rahul Menon,Laptop,Electronics,8,54626.2,437009.6,41192.1,329536.8,107472.8,50000.0,Credit Card,Completed
+SO-00192,2026-07-30,South,Priya Sharma,Headset,Accessories,2,2354.78,4709.56,1239.96,2479.92,2229.64,50000.0,Credit Card,Completed
+SO-00743,2026-07-31,East,Sneha Iyer,Laptop,Electronics,7,49143.39,344003.73,40018.96,280132.72,63871.01,125000.0,Bank Transfer,Pending
+SO-00658,2026-07-31,Central,Vikram Singh,Printer,Electronics,5,12085.74,60428.7,9190.03,45950.15,14478.55,100000.0,Cash,Pending
+SO-00458,2026-07-31,North,Meera Nair,Office Chair,Furniture,8,6342.58,50740.64,4625.51,37004.08,13736.56,50000.0,Bank Transfer,Completed
+SO-00130,2026-07-31,East,Priya Sharma,Keyboard,Accessories,5,1284.06,6420.3,651.64,3258.2,3162.1,125000.0,UPI,Completed
+SO-00475,2026-07-31,West,Divya Rao,Monitor,Electronics,1,14953.03,14953.03,10438.97,10438.97,4514.06,75000.0,Credit Card,Completed
+SO-00782,2026-08-01,Central,Sneha Iyer,Desk,Furniture,7,9531.0,66717.0,6938.62,48570.34,18146.66,50000.0,Cash,Completed
+SO-00099,2026-08-01,West,Vikram Singh,SSD,Storage,3,6689.13,20067.39,4257.08,12771.24,7296.15,150000.0,UPI,Completed
+SO-00673,2026-08-01,Central,Vikram Singh,Router,Networking,7,3778.72,26451.04,2424.74,16973.18,9477.86,75000.0,UPI,Completed
+SO-00341,2026-08-01,South,Sneha Iyer,Mouse,Accessories,8,714.06,5712.48,344.46,2755.68,2956.8,150000.0,Bank Transfer,Completed
+SO-00616,2026-08-02,North,Priya Sharma,Office Chair,Furniture,1,7296.15,7296.15,4628.32,4628.32,2667.83,75000.0,Credit Card,Completed
+SO-00600,2026-08-03,West,Rahul Menon,Laptop,Electronics,2,47986.92,95973.84,40043.32,80086.64,15887.2,50000.0,UPI,Completed
+SO-00569,2026-08-03,Central,Karthik Raj,Printer,Electronics,8,13495.42,107963.36,9087.69,72701.52,35261.84,75000.0,UPI,Completed
+SO-00026,2026-08-04,Central,Arun Kumar,Office Chair,Furniture,4,6460.92,25843.68,4421.99,17687.96,8155.72,125000.0,UPI,Pending
+SO-00771,2026-08-06,South,Meera Nair,Desk,Furniture,8,10335.87,82686.96,6911.3,55290.4,27396.56,75000.0,Bank Transfer,Completed
+SO-00244,2026-08-06,North,Divya Rao,Mouse,Accessories,3,729.43,2188.29,353.77,1061.31,1126.98,50000.0,Bank Transfer,Cancelled
+SO-00652,2026-08-06,North,Karthik Raj,Mouse,Accessories,5,741.64,3708.2,362.53,1812.65,1895.55,150000.0,Cash,Completed
+SO-00502,2026-08-06,West,Meera Nair,Office Chair,Furniture,5,6598.33,32991.65,4524.38,22621.9,10369.75,150000.0,UPI,Completed
+SO-00003,2026-08-07,East,Priya Sharma,Printer,Electronics,1,13742.58,13742.58,8748.27,8748.27,4994.31,150000.0,Cash,Completed
+SO-00123,2026-08-07,South,Sneha Iyer,Monitor,Electronics,1,15450.75,15450.75,10902.85,10902.85,4547.9,50000.0,Credit Card,Completed
+SO-00730,2026-08-08,West,Rahul Menon,SSD,Storage,1,5797.0,5797.0,4200.6,4200.6,1596.4,125000.0,Bank Transfer,Completed
+SO-00372,2026-08-09,Central,Arun Kumar,Headset,Accessories,5,2174.75,10873.75,1237.75,6188.75,4685.0,100000.0,Credit Card,Completed
+SO-00316,2026-08-09,West,Rahul Menon,Monitor,Electronics,8,15393.74,123149.92,10633.73,85069.84,38080.08,125000.0,UPI,Completed
+SO-00255,2026-08-09,South,Arun Kumar,Headset,Accessories,2,2044.22,4088.44,1243.32,2486.64,1601.8,75000.0,Credit Card,Completed
+SO-00156,2026-08-10,North,Divya Rao,Office Chair,Furniture,7,6931.36,48519.52,4533.99,31737.93,16781.59,125000.0,Cash,Cancelled
+SO-00237,2026-08-10,West,Divya Rao,Laptop,Electronics,7,52754.58,369282.06,41202.69,288418.83,80863.23,150000.0,Credit Card,Completed
+SO-00162,2026-08-10,North,Arun Kumar,SSD,Storage,2,5877.13,11754.26,4129.41,8258.82,3495.44,100000.0,Cash,Completed
+SO-00446,2026-08-10,North,Vikram Singh,Mouse,Accessories,1,834.6,834.6,359.49,359.49,475.11,50000.0,Cash,Completed
+SO-00479,2026-08-10,North,Meera Nair,Mouse,Accessories,8,711.03,5688.24,363.01,2904.08,2784.16,125000.0,Bank Transfer,Completed
+SO-00108,2026-08-11,Central,Priya Sharma,Monitor,Electronics,6,15262.44,91574.64,10199.53,61197.18,30377.46,50000.0,Cash,Completed
+SO-00311,2026-08-11,East,Karthik Raj,SSD,Storage,6,6927.52,41565.12,4208.76,25252.56,16312.56,50000.0,UPI,Completed
+SO-00080,2026-08-12,South,Karthik Raj,Router,Networking,6,4170.55,25023.3,2394.3,14365.8,10657.5,100000.0,Bank Transfer,Completed
+SO-00122,2026-08-12,North,Divya Rao,Keyboard,Accessories,5,1268.68,6343.4,660.2,3301.0,3042.4,50000.0,Bank Transfer,Cancelled
+SO-00283,2026-08-13,West,Arun Kumar,Laptop,Electronics,5,50063.84,250319.2,42353.26,211766.3,38552.9,100000.0,Credit Card,Completed
+SO-00312,2026-08-13,East,Meera Nair,Headset,Accessories,7,2247.38,15731.66,1275.8,8930.6,6801.06,150000.0,Bank Transfer,Completed
+SO-00736,2026-08-13,West,Sneha Iyer,Monitor,Electronics,5,15314.8,76574.0,10558.17,52790.85,23783.15,50000.0,UPI,Pending
+SO-00641,2026-08-13,East,Meera Nair,Printer,Electronics,7,13570.31,94992.17,9030.06,63210.42,31781.75,100000.0,Credit Card,Completed
+SO-00049,2026-08-15,South,Priya Sharma,SSD,Storage,7,6374.66,44622.62,4157.66,29103.62,15519.0,100000.0,Credit Card,Pending
+SO-00711,2026-08-15,East,Karthik Raj,Keyboard,Accessories,6,1323.94,7943.64,651.19,3907.14,4036.5,50000.0,Credit Card,Completed
+SO-00257,2026-08-15,Central,Priya Sharma,Router,Networking,4,3954.59,15818.36,2369.26,9477.04,6341.32,100000.0,Credit Card,Completed
+SO-00416,2026-08-15,East,Divya Rao,Monitor,Electronics,2,16185.7,32371.4,10638.98,21277.96,11093.44,125000.0,UPI,Completed
+SO-00550,2026-08-16,East,Arun Kumar,Keyboard,Accessories,7,1205.66,8439.62,644.12,4508.84,3930.78,50000.0,Credit Card,Completed
+SO-00098,2026-08-16,West,Rahul Menon,Router,Networking,6,3852.26,23113.56,2353.68,14122.08,8991.48,100000.0,UPI,Pending
+SO-00191,2026-08-17,South,Sneha Iyer,Office Chair,Furniture,7,6583.42,46083.94,4478.66,31350.62,14733.32,75000.0,Credit Card,Completed
+SO-00060,2026-08-17,East,Arun Kumar,Router,Networking,6,3669.47,22016.82,2383.56,14301.36,7715.46,100000.0,Credit Card,Pending
+SO-00788,2026-08-18,West,Sneha Iyer,Monitor,Electronics,4,14947.46,59789.84,10591.12,42364.48,17425.36,50000.0,UPI,Completed
+SO-00075,2026-08-18,East,Priya Sharma,SSD,Storage,1,6807.17,6807.17,4190.13,4190.13,2617.04,75000.0,Cash,Completed
+SO-00615,2026-08-18,North,Arun Kumar,Office Chair,Furniture,5,7511.58,37557.9,4534.87,22674.35,14883.55,125000.0,UPI,Completed
+SO-00636,2026-08-18,East,Karthik Raj,Headset,Accessories,6,2180.94,13085.64,1251.82,7510.92,5574.72,50000.0,UPI,Completed
+SO-00587,2026-08-19,East,Priya Sharma,Office Chair,Furniture,5,6997.0,34985.0,4573.05,22865.25,12119.75,150000.0,Cash,Completed
+SO-00422,2026-08-20,East,Karthik Raj,Keyboard,Accessories,6,1245.16,7470.96,647.12,3882.72,3588.24,100000.0,UPI,Completed
+SO-00008,2026-08-21,East,Divya Rao,Router,Networking,6,3642.71,21856.26,2373.49,14240.94,7615.32,125000.0,Bank Transfer,Completed
+SO-00175,2026-08-21,West,Meera Nair,Monitor,Electronics,2,14988.85,29977.7,10855.65,21711.3,8266.4,125000.0,UPI,Completed
+SO-00666,2026-08-21,North,Rahul Menon,Desk,Furniture,2,10184.56,20369.12,6742.38,13484.76,6884.36,100000.0,Credit Card,Completed
+SO-00184,2026-08-21,West,Rahul Menon,Mouse,Accessories,3,789.38,2368.14,355.96,1067.88,1300.26,100000.0,Credit Card,Cancelled
+SO-00086,2026-08-22,West,Divya Rao,Mouse,Accessories,7,821.51,5750.57,361.59,2531.13,3219.44,75000.0,Cash,Cancelled
+SO-00043,2026-08-22,West,Vikram Singh,Printer,Electronics,6,12094.15,72564.9,9267.25,55603.5,16961.4,150000.0,Credit Card,Completed
+SO-00204,2026-08-22,West,Vikram Singh,Mouse,Accessories,8,695.8,5566.4,344.6,2756.8,2809.6,125000.0,UPI,Completed
+SO-00223,2026-08-24,West,Divya Rao,Mouse,Accessories,6,728.64,4371.84,360.73,2164.38,2207.46,75000.0,UPI,Completed
+SO-00110,2026-08-24,Central,Karthik Raj,Keyboard,Accessories,3,1265.94,3797.82,671.92,2015.76,1782.06,100000.0,Bank Transfer,Completed
+SO-00541,2026-08-25,East,Arun Kumar,Printer,Electronics,3,11575.52,34726.56,9243.98,27731.94,6994.62,125000.0,Cash,Completed
+SO-00430,2026-08-27,South,Meera Nair,SSD,Storage,5,6720.21,33601.05,4266.25,21331.25,12269.8,125000.0,Cash,Completed
+SO-00177,2026-08-28,South,Vikram Singh,Office Chair,Furniture,2,6851.46,13702.92,4662.89,9325.78,4377.14,50000.0,Bank Transfer,Completed
+SO-00774,2026-08-28,North,Rahul Menon,Desk,Furniture,8,10189.68,81517.44,6611.91,52895.28,28622.16,100000.0,Credit Card,Completed
+SO-00015,2026-08-28,North,Karthik Raj,SSD,Storage,1,6222.82,6222.82,4213.4,4213.4,2009.42,75000.0,Bank Transfer,Completed
+SO-00212,2026-08-28,East,Rahul Menon,Keyboard,Accessories,7,1158.64,8110.48,632.8,4429.6,3680.88,50000.0,Bank Transfer,Completed
+SO-00727,2026-08-29,South,Karthik Raj,Office Chair,Furniture,4,7601.64,30406.56,4385.54,17542.16,12864.4,150000.0,Bank Transfer,Pending
+SO-00395,2026-08-29,North,Vikram Singh,Laptop,Electronics,1,57665.97,57665.97,41047.91,41047.91,16618.06,150000.0,Cash,Completed
+SO-00236,2026-08-29,Central,Vikram Singh,SSD,Storage,2,6250.79,12501.58,4292.41,8584.82,3916.76,100000.0,Bank Transfer,Completed
+SO-00225,2026-08-30,North,Sneha Iyer,Office Chair,Furniture,6,7120.36,42722.16,4599.36,27596.16,15126.0,50000.0,Credit Card,Completed
+SO-00681,2026-08-30,South,Vikram Singh,Office Chair,Furniture,4,7120.85,28483.4,4613.98,18455.92,10027.48,125000.0,Credit Card,Completed
+SO-00697,2026-08-30,West,Meera Nair,Mouse,Accessories,7,701.86,4913.02,351.49,2460.43,2452.59,125000.0,Cash,Completed
+SO-00174,2026-08-30,South,Priya Sharma,Printer,Electronics,8,13942.98,111543.84,8878.91,71031.28,40512.56,150000.0,UPI,Completed
+SO-00461,2026-08-30,North,Karthik Raj,Headset,Accessories,8,2448.32,19586.56,1224.97,9799.76,9786.8,50000.0,Bank Transfer,Completed
+SO-00793,2026-08-30,East,Rahul Menon,SSD,Storage,4,5973.49,23893.96,4092.45,16369.8,7524.16,100000.0,Bank Transfer,Completed
+SO-00318,2026-08-31,West,Karthik Raj,Keyboard,Accessories,4,1220.65,4882.6,650.34,2601.36,2281.24,100000.0,Credit Card,Completed
+SO-00676,2026-08-31,South,Karthik Raj,Monitor,Electronics,7,16163.63,113145.41,10665.25,74656.75,38488.66,75000.0,Credit Card,Completed
+SO-00713,2026-09-01,North,Arun Kumar,SSD,Storage,1,6052.74,6052.74,4268.07,4268.07,1784.67,100000.0,UPI,Completed
+SO-00737,2026-09-01,South,Meera Nair,Keyboard,Accessories,2,1224.15,2448.3,655.1,1310.2,1138.1,100000.0,Credit Card,Completed
+SO-00317,2026-09-01,Central,Divya Rao,Laptop,Electronics,6,48289.02,289734.12,39783.94,238703.64,51030.48,75000.0,Cash,Completed
+SO-00760,2026-09-01,North,Rahul Menon,Printer,Electronics,2,12091.71,24183.42,9270.96,18541.92,5641.5,125000.0,Bank Transfer,Completed
+SO-00731,2026-09-01,South,Divya Rao,Desk,Furniture,3,10635.53,31906.59,6928.75,20786.25,11120.34,150000.0,Cash,Completed
+SO-00662,2026-09-03,North,Rahul Menon,Mouse,Accessories,4,778.32,3113.28,343.09,1372.36,1740.92,150000.0,UPI,Completed
+SO-00013,2026-09-03,West,Sneha Iyer,Monitor,Electronics,1,13728.87,13728.87,10389.39,10389.39,3339.48,125000.0,Bank Transfer,Completed
+SO-00557,2026-09-03,West,Priya Sharma,Keyboard,Accessories,3,1277.94,3833.82,666.71,2000.13,1833.69,100000.0,UPI,Completed
+SO-00739,2026-09-04,North,Meera Nair,Router,Networking,7,4186.82,29307.74,2427.73,16994.11,12313.63,125000.0,Bank Transfer,Completed
+SO-00631,2026-09-04,East,Divya Rao,Monitor,Electronics,6,13709.42,82256.52,10699.08,64194.48,18062.04,150000.0,Cash,Completed
+SO-00432,2026-09-04,West,Vikram Singh,Office Chair,Furniture,1,7002.49,7002.49,4415.51,4415.51,2586.98,150000.0,Cash,Completed
+SO-00377,2026-09-04,South,Vikram Singh,Keyboard,Accessories,4,1239.71,4958.84,635.32,2541.28,2417.56,125000.0,Credit Card,Completed
+SO-00603,2026-09-04,West,Rahul Menon,Monitor,Electronics,8,13464.71,107717.68,10600.38,84803.04,22914.64,150000.0,Credit Card,Completed
+SO-00757,2026-09-04,South,Vikram Singh,Headset,Accessories,3,2342.72,7028.16,1267.77,3803.31,3224.85,75000.0,UPI,Completed
+SO-00215,2026-09-04,East,Karthik Raj,Office Chair,Furniture,1,6580.14,6580.14,4523.41,4523.41,2056.73,150000.0,Credit Card,Completed
+SO-00471,2026-09-04,North,Priya Sharma,Router,Networking,3,4113.02,12339.06,2455.67,7367.01,4972.05,125000.0,Cash,Completed
+SO-00062,2026-09-06,East,Priya Sharma,SSD,Storage,2,5742.79,11485.58,4106.53,8213.06,3272.52,50000.0,Bank Transfer,Completed
+SO-00059,2026-09-06,East,Priya Sharma,Desk,Furniture,7,10338.29,72368.03,6621.1,46347.7,26020.33,150000.0,Credit Card,Completed
+SO-00391,2026-09-07,Central,Rahul Menon,SSD,Storage,1,6751.07,6751.07,4125.44,4125.44,2625.63,100000.0,Cash,Completed
+SO-00512,2026-09-07,Central,Sneha Iyer,Laptop,Electronics,5,50973.06,254865.3,40660.74,203303.7,51561.6,100000.0,Credit Card,Cancelled
+SO-00378,2026-09-07,South,Divya Rao,SSD,Storage,4,6009.02,24036.08,4218.53,16874.12,7161.96,125000.0,UPI,Completed
+SO-00463,2026-09-08,North,Vikram Singh,Monitor,Electronics,6,16195.3,97171.8,10683.34,64100.04,33071.76,125000.0,Credit Card,Completed
+SO-00360,2026-09-08,South,Sneha Iyer,Mouse,Accessories,3,793.92,2381.76,340.11,1020.33,1361.43,150000.0,UPI,Completed
+SO-00493,2026-09-09,East,Karthik Raj,Router,Networking,1,3746.0,3746.0,2411.24,2411.24,1334.76,150000.0,Credit Card,Completed
+SO-00247,2026-09-11,North,Karthik Raj,SSD,Storage,3,6101.85,18305.55,4234.9,12704.7,5600.85,100000.0,Bank Transfer,Completed
+SO-00234,2026-09-11,Central,Priya Sharma,Mouse,Accessories,5,783.28,3916.4,354.45,1772.25,2144.15,75000.0,Bank Transfer,Completed
+SO-00042,2026-09-11,West,Sneha Iyer,Office Chair,Furniture,1,6955.9,6955.9,4578.35,4578.35,2377.55,125000.0,Cash,Completed
+SO-00051,2026-09-11,North,Rahul Menon,Router,Networking,2,3741.09,7482.18,2354.11,4708.22,2773.96,50000.0,Bank Transfer,Completed
+SO-00742,2026-09-12,North,Priya Sharma,Desk,Furniture,2,9986.24,19972.48,6563.07,13126.14,6846.34,75000.0,Bank Transfer,Completed
+SO-00014,2026-09-12,Central,Karthik Raj,Office Chair,Furniture,6,6816.06,40896.36,4493.77,26962.62,13933.74,125000.0,Credit Card,Completed
+SO-00657,2026-09-13,Central,Priya Sharma,Keyboard,Accessories,1,1109.99,1109.99,653.76,653.76,456.23,50000.0,UPI,Completed
+SO-00207,2026-09-13,North,Vikram Singh,Printer,Electronics,4,13808.37,55233.48,8884.9,35539.6,19693.88,150000.0,UPI,Completed
+SO-00714,2026-09-13,South,Vikram Singh,Headset,Accessories,1,2408.84,2408.84,1295.11,1295.11,1113.73,75000.0,Bank Transfer,Completed
+SO-00489,2026-09-13,West,Arun Kumar,Router,Networking,5,3665.51,18327.55,2486.62,12433.1,5894.45,50000.0,UPI,Completed
+SO-00128,2026-09-13,South,Vikram Singh,Headset,Accessories,7,2097.92,14685.44,1225.35,8577.45,6107.99,100000.0,Bank Transfer,Completed
+SO-00423,2026-09-13,West,Rahul Menon,SSD,Storage,5,6797.56,33987.8,4270.05,21350.25,12637.55,125000.0,UPI,Completed
+SO-00089,2026-09-14,Central,Sneha Iyer,Mouse,Accessories,5,800.27,4001.35,346.75,1733.75,2267.6,50000.0,Cash,Completed
+SO-00320,2026-09-14,Central,Sneha Iyer,Headset,Accessories,3,2150.49,6451.47,1227.77,3683.31,2768.16,125000.0,Cash,Completed
+SO-00370,2026-09-15,East,Vikram Singh,Laptop,Electronics,3,52980.3,158940.9,40336.77,121010.31,37930.59,150000.0,Cash,Completed
+SO-00173,2026-09-15,Central,Priya Sharma,Laptop,Electronics,1,49478.24,49478.24,40360.7,40360.7,9117.54,75000.0,Bank Transfer,Cancelled
+SO-00645,2026-09-15,East,Vikram Singh,SSD,Storage,6,6338.66,38031.96,4198.34,25190.04,12841.92,50000.0,Cash,Completed
+SO-00002,2026-09-16,North,Meera Nair,Printer,Electronics,3,13592.24,40776.72,8797.04,26391.12,14385.6,50000.0,Bank Transfer,Cancelled
+SO-00734,2026-09-16,East,Arun Kumar,Printer,Electronics,7,13395.0,93765.0,9005.22,63036.54,30728.46,75000.0,Credit Card,Completed
+SO-00402,2026-09-17,North,Arun Kumar,Printer,Electronics,3,13327.57,39982.71,8845.8,26537.4,13445.31,75000.0,Cash,Completed
+SO-00050,2026-09-17,West,Meera Nair,Router,Networking,8,3898.45,31187.6,2452.71,19621.68,11565.92,50000.0,Credit Card,Completed
+SO-00112,2026-09-18,West,Divya Rao,Desk,Furniture,4,10042.31,40169.24,6509.89,26039.56,14129.68,150000.0,Bank Transfer,Completed
+SO-00602,2026-09-18,South,Rahul Menon,Laptop,Electronics,4,49425.65,197702.6,40233.73,160934.92,36767.68,150000.0,UPI,Completed
+SO-00766,2026-09-18,West,Karthik Raj,Office Chair,Furniture,1,7418.73,7418.73,4586.69,4586.69,2832.04,75000.0,UPI,Completed
+SO-00598,2026-09-18,East,Priya Sharma,Laptop,Electronics,5,50275.95,251379.75,40837.87,204189.35,47190.4,50000.0,Credit Card,Completed
+SO-00210,2026-09-18,West,Sneha Iyer,Laptop,Electronics,8,52021.3,416170.4,40414.86,323318.88,92851.52,75000.0,UPI,Completed
+SO-00107,2026-09-18,Central,Arun Kumar,Office Chair,Furniture,3,6811.09,20433.27,4503.62,13510.86,6922.41,75000.0,Bank Transfer,Completed
+SO-00613,2026-09-19,East,Meera Nair,Printer,Electronics,4,11937.05,47748.2,8748.32,34993.28,12754.92,100000.0,Bank Transfer,Completed
+SO-00160,2026-09-19,East,Meera Nair,Headset,Accessories,7,2034.55,14241.85,1258.04,8806.28,5435.57,100000.0,UPI,Completed
+SO-00025,2026-09-19,Central,Vikram Singh,Printer,Electronics,2,12620.61,25241.22,8977.32,17954.64,7286.58,50000.0,Credit Card,Completed
+SO-00278,2026-09-19,West,Karthik Raj,Headset,Accessories,5,2063.91,10319.55,1249.57,6247.85,4071.7,150000.0,Cash,Pending
+SO-00690,2026-09-19,West,Priya Sharma,Desk,Furniture,5,8911.1,44555.5,6811.46,34057.3,10498.2,50000.0,Credit Card,Completed
+SO-00106,2026-09-20,South,Sneha Iyer,Router,Networking,5,4043.03,20215.15,2413.5,12067.5,8147.65,50000.0,Bank Transfer,Pending
+SO-00725,2026-09-20,South,Vikram Singh,Desk,Furniture,1,8809.22,8809.22,6706.85,6706.85,2102.37,150000.0,UPI,Completed
+SO-00476,2026-09-20,West,Arun Kumar,Monitor,Electronics,8,14943.74,119549.92,10384.13,83073.04,36476.88,75000.0,Cash,Completed
+SO-00249,2026-09-20,Central,Karthik Raj,Desk,Furniture,7,9587.94,67115.58,6605.87,46241.09,20874.49,50000.0,UPI,Completed
+SO-00016,2026-09-20,South,Vikram Singh,Desk,Furniture,6,9971.1,59826.6,6804.99,40829.94,18996.66,75000.0,Bank Transfer,Completed
+SO-00213,2026-09-21,North,Meera Nair,Desk,Furniture,7,8983.76,62886.32,6865.21,48056.47,14829.85,150000.0,Credit Card,Pending
+SO-00559,2026-09-22,West,Sneha Iyer,Headset,Accessories,3,2112.12,6336.36,1219.93,3659.79,2676.57,50000.0,Cash,Completed
+SO-00639,2026-09-22,East,Meera Nair,SSD,Storage,5,6021.17,30105.85,4361.0,21805.0,8300.85,75000.0,Cash,Completed
+SO-00745,2026-09-23,South,Sneha Iyer,Router,Networking,6,3583.61,21501.66,2377.29,14263.74,7237.92,150000.0,Bank Transfer,Completed
+SO-00135,2026-09-23,West,Rahul Menon,Office Chair,Furniture,1,6323.26,6323.26,4554.49,4554.49,1768.77,75000.0,Credit Card,Completed
+SO-00071,2026-09-23,Central,Vikram Singh,Headset,Accessories,1,2285.61,2285.61,1238.29,1238.29,1047.32,50000.0,UPI,Completed
+SO-00261,2026-09-23,West,Meera Nair,SSD,Storage,5,6221.39,31106.95,4242.12,21210.6,9896.35,125000.0,UPI,Completed
+SO-00692,2026-09-23,South,Arun Kumar,Headset,Accessories,8,2134.99,17079.92,1276.0,10208.0,6871.92,100000.0,Bank Transfer,Completed
+SO-00716,2026-09-24,East,Sneha Iyer,Laptop,Electronics,4,50383.45,201533.8,41856.54,167426.16,34107.64,75000.0,Bank Transfer,Completed
+SO-00105,2026-09-24,West,Meera Nair,Headset,Accessories,6,2157.09,12942.54,1295.41,7772.46,5170.08,75000.0,Credit Card,Completed
+SO-00484,2026-09-24,East,Rahul Menon,Router,Networking,4,3516.12,14064.48,2486.34,9945.36,4119.12,150000.0,Cash,Completed
+SO-00686,2026-09-25,East,Arun Kumar,Headset,Accessories,5,2250.92,11254.6,1289.27,6446.35,4808.25,75000.0,Credit Card,Completed
+SO-00591,2026-09-25,Central,Priya Sharma,Mouse,Accessories,1,717.85,717.85,344.18,344.18,373.67,75000.0,Cash,Completed
+SO-00596,2026-09-25,East,Arun Kumar,Printer,Electronics,8,11862.46,94899.68,9058.79,72470.32,22429.36,125000.0,UPI,Completed
+SO-00551,2026-09-26,East,Arun Kumar,Headset,Accessories,8,2131.39,17051.12,1262.73,10101.84,6949.28,50000.0,UPI,Completed
+SO-00654,2026-09-26,North,Karthik Raj,Laptop,Electronics,7,51968.33,363778.31,42135.57,294948.99,68829.32,125000.0,UPI,Completed
+SO-00472,2026-09-26,North,Sneha Iyer,SSD,Storage,6,5945.6,35673.6,4264.54,25587.24,10086.36,75000.0,UPI,Completed
+SO-00428,2026-09-26,South,Rahul Menon,SSD,Storage,1,6438.3,6438.3,4149.6,4149.6,2288.7,150000.0,Credit Card,Completed
+SO-00103,2026-09-26,North,Meera Nair,Laptop,Electronics,4,57720.64,230882.56,40753.59,163014.36,67868.2,150000.0,Cash,Completed
+SO-00092,2026-09-26,East,Karthik Raj,Router,Networking,6,4143.01,24858.06,2474.93,14849.58,10008.48,125000.0,UPI,Completed
+SO-00336,2026-09-27,Central,Sneha Iyer,Desk,Furniture,6,10591.72,63550.32,6694.53,40167.18,23383.14,75000.0,UPI,Completed
+SO-00291,2026-09-27,West,Rahul Menon,Office Chair,Furniture,8,6846.71,54773.68,4606.57,36852.56,17921.12,50000.0,Cash,Completed
+SO-00227,2026-09-28,Central,Rahul Menon,Monitor,Electronics,2,16159.8,32319.6,10848.63,21697.26,10622.34,150000.0,UPI,Pending
+SO-00166,2026-09-29,North,Vikram Singh,Mouse,Accessories,8,815.62,6524.96,342.38,2739.04,3785.92,150000.0,UPI,Completed
+SO-00514,2026-09-30,North,Vikram Singh,Monitor,Electronics,8,14976.46,119811.68,10509.98,84079.84,35731.84,150000.0,Bank Transfer,Completed
+SO-00741,2026-09-30,South,Sneha Iyer,Laptop,Electronics,8,52259.81,418078.48,40559.05,324472.4,93606.08,50000.0,Credit Card,Completed
+SO-00028,2026-10-02,West,Vikram Singh,Router,Networking,7,3980.57,27863.99,2437.06,17059.42,10804.57,125000.0,UPI,Completed
+SO-00149,2026-10-02,South,Karthik Raj,Keyboard,Accessories,4,1240.3,4961.2,651.51,2606.04,2355.16,75000.0,Credit Card,Completed
+SO-00605,2026-10-03,West,Sneha Iyer,Headset,Accessories,7,2440.63,17084.41,1269.55,8886.85,8197.56,125000.0,Cash,Completed
+SO-00302,2026-10-03,West,Divya Rao,Mouse,Accessories,6,756.4,4538.4,343.33,2059.98,2478.42,125000.0,Credit Card,Completed
+SO-00794,2026-10-03,East,Priya Sharma,Mouse,Accessories,4,735.27,2941.08,363.78,1455.12,1485.96,150000.0,Credit Card,Pending
+SO-00524,2026-10-03,East,Divya Rao,Router,Networking,2,3726.72,7453.44,2477.32,4954.64,2498.8,100000.0,UPI,Completed
+SO-00433,2026-10-03,Central,Meera Nair,Monitor,Electronics,3,14931.97,44795.91,10598.81,31796.43,12999.48,50000.0,UPI,Completed
+SO-00038,2026-10-04,North,Vikram Singh,Router,Networking,8,3849.38,30795.04,2492.29,19938.32,10856.72,125000.0,UPI,Completed
+SO-00553,2026-10-04,South,Meera Nair,SSD,Storage,8,6639.41,53115.28,4324.54,34596.32,18518.96,100000.0,Cash,Completed
+SO-00334,2026-10-05,West,Vikram Singh,Desk,Furniture,1,9794.99,9794.99,6778.73,6778.73,3016.26,100000.0,Cash,Completed
+SO-00090,2026-10-05,South,Divya Rao,Laptop,Electronics,7,49990.86,349936.02,42472.22,297305.54,52630.48,125000.0,UPI,Completed
+SO-00545,2026-10-05,Central,Sneha Iyer,Mouse,Accessories,2,752.97,1505.94,344.67,689.34,816.6,50000.0,Bank Transfer,Completed
+SO-00482,2026-10-05,East,Rahul Menon,Laptop,Electronics,6,52218.97,313313.82,40028.79,240172.74,73141.08,125000.0,Bank Transfer,Completed
+SO-00388,2026-10-05,Central,Vikram Singh,Keyboard,Accessories,3,1202.48,3607.44,638.14,1914.42,1693.02,75000.0,UPI,Completed
+SO-00084,2026-10-06,North,Arun Kumar,SSD,Storage,2,6351.3,12702.6,4211.71,8423.42,4279.18,50000.0,Credit Card,Completed
+SO-00101,2026-10-06,West,Meera Nair,Router,Networking,1,3844.28,3844.28,2349.68,2349.68,1494.6,100000.0,Credit Card,Completed
+SO-00582,2026-10-06,East,Priya Sharma,Desk,Furniture,8,10353.84,82830.72,6934.67,55477.36,27353.36,150000.0,Bank Transfer,Completed
+SO-00611,2026-10-06,South,Arun Kumar,Office Chair,Furniture,8,7212.98,57703.84,4415.89,35327.12,22376.72,50000.0,Cash,Completed
+SO-00589,2026-10-07,South,Karthik Raj,Laptop,Electronics,2,57303.35,114606.7,41295.2,82590.4,32016.3,125000.0,UPI,Completed
+SO-00459,2026-10-08,South,Rahul Menon,Monitor,Electronics,7,13873.0,97111.0,10185.61,71299.27,25811.73,150000.0,UPI,Completed
+SO-00019,2026-10-08,Central,Arun Kumar,Mouse,Accessories,4,707.38,2829.52,341.27,1365.08,1464.44,50000.0,Credit Card,Completed
+SO-00513,2026-10-08,Central,Vikram Singh,Headset,Accessories,5,2204.18,11020.9,1260.86,6304.3,4716.6,100000.0,Cash,Completed
+SO-00590,2026-10-09,East,Sneha Iyer,Printer,Electronics,4,12158.87,48635.48,8945.89,35783.56,12851.92,125000.0,UPI,Completed
+SO-00093,2026-10-09,North,Vikram Singh,Mouse,Accessories,2,714.19,1428.38,362.53,725.06,703.32,75000.0,Bank Transfer,Pending
+SO-00775,2026-10-10,Central,Priya Sharma,Office Chair,Furniture,2,7614.49,15228.98,4437.34,8874.68,6354.3,125000.0,Cash,Completed
+SO-00723,2026-10-10,West,Meera Nair,Monitor,Electronics,3,14026.36,42079.08,10853.34,32560.02,9519.06,50000.0,UPI,Completed
+SO-00361,2026-10-10,West,Karthik Raj,Router,Networking,5,4011.52,20057.6,2453.45,12267.25,7790.35,75000.0,Credit Card,Completed
+SO-00477,2026-10-10,North,Arun Kumar,Laptop,Electronics,1,51050.98,51050.98,41392.46,41392.46,9658.52,50000.0,Bank Transfer,Completed
+SO-00650,2026-10-11,Central,Karthik Raj,Desk,Furniture,7,9505.63,66539.41,6707.63,46953.41,19586.0,75000.0,Bank Transfer,Completed
+SO-00297,2026-10-11,North,Vikram Singh,Desk,Furniture,4,10305.43,41221.72,6619.4,26477.6,14744.12,100000.0,Cash,Cancelled
+SO-00560,2026-10-12,North,Divya Rao,Printer,Electronics,4,12359.54,49438.16,8894.84,35579.36,13858.8,75000.0,UPI,Completed
+SO-00780,2026-10-12,North,Rahul Menon,Desk,Furniture,8,9164.31,73314.48,6727.86,53822.88,19491.6,150000.0,Bank Transfer,Completed
+SO-00151,2026-10-13,East,Vikram Singh,Router,Networking,2,3923.63,7847.26,2454.93,4909.86,2937.4,150000.0,Cash,Completed
+SO-00125,2026-10-13,North,Sneha Iyer,SSD,Storage,4,6102.72,24410.88,4294.15,17176.6,7234.28,75000.0,Cash,Completed
+SO-00146,2026-10-13,East,Priya Sharma,Keyboard,Accessories,8,1195.38,9563.04,648.59,5188.72,4374.32,125000.0,Credit Card,Completed
+SO-00643,2026-10-13,Central,Arun Kumar,Monitor,Electronics,2,14879.19,29758.38,10806.94,21613.88,8144.5,100000.0,Credit Card,Completed
+SO-00610,2026-10-14,North,Sneha Iyer,Printer,Electronics,7,13624.14,95368.98,8914.61,62402.27,32966.71,100000.0,Cash,Pending
+SO-00232,2026-10-14,Central,Vikram Singh,Printer,Electronics,3,13215.12,39645.36,9269.54,27808.62,11836.74,75000.0,Credit Card,Completed
+SO-00006,2026-10-14,East,Arun Kumar,SSD,Storage,8,6661.41,53291.28,4279.25,34234.0,19057.28,100000.0,UPI,Completed
+SO-00037,2026-10-14,East,Vikram Singh,SSD,Storage,6,6133.65,36801.9,4110.42,24662.52,12139.38,150000.0,Credit Card,Completed
+SO-00668,2026-10-15,East,Divya Rao,Desk,Furniture,1,9258.95,9258.95,6718.65,6718.65,2540.3,100000.0,Credit Card,Completed
+SO-00427,2026-10-16,North,Vikram Singh,Printer,Electronics,2,11529.52,23059.04,8886.21,17772.42,5286.62,125000.0,Cash,Pending
+SO-00504,2026-10-17,South,Meera Nair,Headset,Accessories,1,2398.12,2398.12,1287.82,1287.82,1110.3,50000.0,Credit Card,Completed
+SO-00492,2026-10-17,Central,Arun Kumar,Router,Networking,7,3944.11,27608.77,2458.01,17206.07,10402.7,100000.0,UPI,Completed
+SO-00396,2026-10-20,South,Vikram Singh,Keyboard,Accessories,2,1295.88,2591.76,670.88,1341.76,1250.0,125000.0,Credit Card,Completed
+SO-00558,2026-10-20,South,Rahul Menon,Laptop,Electronics,7,53151.87,372063.09,40028.69,280200.83,91862.26,150000.0,Cash,Completed
+SO-00781,2026-10-21,Central,Divya Rao,Router,Networking,2,3937.83,7875.66,2398.01,4796.02,3079.64,50000.0,Credit Card,Completed
+SO-00517,2026-10-22,Central,Sneha Iyer,Keyboard,Accessories,6,1285.99,7715.94,648.34,3890.04,3825.9,150000.0,Bank Transfer,Completed
+SO-00565,2026-10-24,Central,Rahul Menon,Mouse,Accessories,5,829.18,4145.9,363.03,1815.15,2330.75,125000.0,Bank Transfer,Completed
+SO-00035,2026-10-24,East,Meera Nair,Keyboard,Accessories,8,1291.68,10333.44,669.94,5359.52,4973.92,150000.0,Credit Card,Completed
+SO-00375,2026-10-24,North,Meera Nair,Keyboard,Accessories,3,1315.59,3946.77,663.69,1991.07,1955.7,50000.0,Cash,Completed
+SO-00389,2026-10-25,North,Karthik Raj,Monitor,Electronics,4,15929.42,63717.68,10186.99,40747.96,22969.72,50000.0,Credit Card,Completed
+SO-00362,2026-10-25,South,Arun Kumar,Office Chair,Furniture,1,6391.93,6391.93,4571.32,4571.32,1820.61,125000.0,Bank Transfer,Cancelled
+SO-00358,2026-10-25,North,Divya Rao,Desk,Furniture,3,9214.67,27644.01,6746.42,20239.26,7404.75,100000.0,UPI,Completed
+SO-00579,2026-10-26,North,Arun Kumar,Monitor,Electronics,5,14694.42,73472.1,10457.41,52287.05,21185.05,150000.0,UPI,Completed
+SO-00364,2026-10-26,South,Arun Kumar,SSD,Storage,1,6852.47,6852.47,4081.65,4081.65,2770.82,125000.0,UPI,Completed
+SO-00048,2026-10-26,East,Sneha Iyer,Desk,Furniture,1,9601.23,9601.23,6796.6,6796.6,2804.63,150000.0,Cash,Completed
+SO-00095,2026-10-27,South,Karthik Raj,Monitor,Electronics,8,14737.89,117903.12,10885.61,87084.88,30818.24,150000.0,UPI,Completed
+SO-00304,2026-10-27,West,Sneha Iyer,Printer,Electronics,8,12286.79,98294.32,8953.75,71630.0,26664.32,75000.0,UPI,Completed
+SO-00179,2026-10-28,Central,Arun Kumar,Headset,Accessories,6,2098.3,12589.8,1294.46,7766.76,4823.04,100000.0,Credit Card,Completed
+SO-00740,2026-10-28,Central,Arun Kumar,Monitor,Electronics,3,15736.99,47210.97,10239.17,30717.51,16493.46,150000.0,UPI,Completed
+SO-00592,2026-10-29,North,Sneha Iyer,Mouse,Accessories,2,703.67,1407.34,360.96,721.92,685.42,75000.0,Cash,Completed
+SO-00220,2026-10-29,South,Meera Nair,Headset,Accessories,3,2362.88,7088.64,1241.97,3725.91,3362.73,150000.0,Cash,Completed
+SO-00067,2026-10-30,South,Meera Nair,Mouse,Accessories,1,714.82,714.82,357.27,357.27,357.55,150000.0,Credit Card,Completed
+SO-00345,2026-10-30,Central,Karthik Raj,Monitor,Electronics,2,15468.65,30937.3,10793.17,21586.34,9350.96,75000.0,Credit Card,Completed
+SO-00202,2026-10-31,West,Rahul Menon,Mouse,Accessories,8,729.69,5837.52,350.03,2800.24,3037.28,125000.0,Cash,Completed
+SO-00529,2026-11-02,South,Rahul Menon,Desk,Furniture,7,9322.87,65260.09,6856.35,47994.45,17265.64,150000.0,Credit Card,Completed
+SO-00324,2026-11-02,East,Meera Nair,Desk,Furniture,5,8871.37,44356.85,6578.88,32894.4,11462.45,150000.0,Credit Card,Completed
+SO-00153,2026-11-03,Central,Karthik Raj,SSD,Storage,5,5709.73,28548.65,4085.33,20426.65,8122.0,50000.0,UPI,Completed
+SO-00669,2026-11-03,West,Meera Nair,Mouse,Accessories,8,714.51,5716.08,348.6,2788.8,2927.28,75000.0,UPI,Completed
+SO-00642,2026-11-03,South,Rahul Menon,Office Chair,Furniture,7,6284.27,43989.89,4426.67,30986.69,13003.2,75000.0,UPI,Completed
+SO-00530,2026-11-04,West,Meera Nair,Keyboard,Accessories,3,1196.88,3590.64,667.81,2003.43,1587.21,50000.0,UPI,Completed
+SO-00733,2026-11-04,Central,Priya Sharma,Headset,Accessories,3,2444.37,7333.11,1240.14,3720.42,3612.69,100000.0,Credit Card,Completed
+SO-00715,2026-11-04,East,Vikram Singh,Headset,Accessories,8,2177.06,17416.48,1237.48,9899.84,7516.64,125000.0,Bank Transfer,Completed
+SO-00527,2026-11-05,East,Meera Nair,SSD,Storage,4,6852.04,27408.16,4257.07,17028.28,10379.88,125000.0,Bank Transfer,Completed
+SO-00452,2026-11-05,South,Rahul Menon,Desk,Furniture,3,9968.21,29904.63,6586.56,19759.68,10144.95,125000.0,Credit Card,Pending
+SO-00586,2026-11-05,East,Sneha Iyer,Monitor,Electronics,5,14716.14,73580.7,10821.09,54105.45,19475.25,50000.0,Credit Card,Completed
+SO-00264,2026-11-05,North,Vikram Singh,Desk,Furniture,6,9148.96,54893.76,6902.13,41412.78,13480.98,125000.0,UPI,Completed
+SO-00061,2026-11-05,North,Divya Rao,Router,Networking,6,3610.35,21662.1,2335.96,14015.76,7646.34,50000.0,UPI,Completed
+SO-00499,2026-11-06,South,Divya Rao,Desk,Furniture,4,9250.18,37000.72,6563.86,26255.44,10745.28,125000.0,UPI,Completed
+SO-00438,2026-11-06,South,Rahul Menon,Desk,Furniture,4,9824.39,39297.56,6646.34,26585.36,12712.2,150000.0,Cash,Completed
+SO-00577,2026-11-06,North,Sneha Iyer,Mouse,Accessories,7,755.63,5289.41,356.8,2497.6,2791.81,150000.0,UPI,Completed
+SO-00024,2026-11-06,South,Vikram Singh,Headset,Accessories,2,2391.97,4783.94,1299.05,2598.1,2185.84,150000.0,Cash,Completed
+SO-00421,2026-11-06,West,Arun Kumar,Headset,Accessories,8,2027.29,16218.32,1226.59,9812.72,6405.6,50000.0,Bank Transfer,Completed
+SO-00470,2026-11-08,Central,Rahul Menon,Printer,Electronics,2,13369.75,26739.5,8953.53,17907.06,8832.44,50000.0,Credit Card,Completed
+SO-00491,2026-11-08,West,Karthik Raj,Monitor,Electronics,3,15723.14,47169.42,10300.84,30902.52,16266.9,100000.0,Bank Transfer,Completed
+SO-00693,2026-11-08,Central,Vikram Singh,Keyboard,Accessories,1,1266.18,1266.18,641.89,641.89,624.29,100000.0,Bank Transfer,Completed
+SO-00722,2026-11-08,North,Rahul Menon,Headset,Accessories,7,2138.09,14966.63,1265.45,8858.15,6108.48,100000.0,Cash,Completed
+SO-00764,2026-11-09,West,Rahul Menon,Headset,Accessories,7,2426.16,16983.12,1292.18,9045.26,7937.86,125000.0,UPI,Completed
+SO-00680,2026-11-09,West,Vikram Singh,SSD,Storage,4,6515.67,26062.68,4231.68,16926.72,9135.96,100000.0,Cash,Completed
+SO-00382,2026-11-09,North,Divya Rao,Mouse,Accessories,2,790.71,1581.42,345.75,691.5,889.92,75000.0,Credit Card,Completed
+SO-00754,2026-11-09,West,Rahul Menon,Desk,Furniture,8,9515.06,76120.48,6681.76,53454.08,22666.4,100000.0,Cash,Completed
+SO-00348,2026-11-09,Central,Vikram Singh,SSD,Storage,1,6123.5,6123.5,4313.82,4313.82,1809.68,150000.0,Cash,Completed
+SO-00409,2026-11-09,South,Vikram Singh,Laptop,Electronics,7,51755.28,362286.96,40861.28,286028.96,76258.0,100000.0,Credit Card,Completed
+SO-00181,2026-11-10,West,Meera Nair,SSD,Storage,4,5786.86,23147.44,4248.33,16993.32,6154.12,125000.0,UPI,Completed
+SO-00319,2026-11-10,South,Sneha Iyer,Keyboard,Accessories,5,1319.55,6597.75,675.77,3378.85,3218.9,50000.0,UPI,Completed
+SO-00286,2026-11-10,South,Arun Kumar,Monitor,Electronics,5,14886.42,74432.1,10315.77,51578.85,22853.25,50000.0,Cash,Completed
+SO-00081,2026-11-11,North,Priya Sharma,Mouse,Accessories,4,780.27,3121.08,362.42,1449.68,1671.4,75000.0,Credit Card,Completed
+SO-00694,2026-11-12,North,Rahul Menon,Mouse,Accessories,1,795.56,795.56,363.76,363.76,431.8,150000.0,Cash,Completed
+SO-00640,2026-11-13,East,Karthik Raj,Headset,Accessories,1,2099.62,2099.62,1246.13,1246.13,853.49,125000.0,Bank Transfer,Completed
+SO-00383,2026-11-13,Central,Vikram Singh,Laptop,Electronics,8,58104.22,464833.76,42280.82,338246.56,126587.2,100000.0,UPI,Completed
+SO-00571,2026-11-13,East,Meera Nair,Printer,Electronics,7,13069.38,91485.66,9069.16,63484.12,28001.54,75000.0,Bank Transfer,Completed
+SO-00763,2026-11-13,North,Sneha Iyer,Monitor,Electronics,3,15871.14,47613.42,10612.89,31838.67,15774.75,100000.0,UPI,Completed
+SO-00776,2026-11-14,East,Vikram Singh,Router,Networking,2,3816.48,7632.96,2421.84,4843.68,2789.28,100000.0,Credit Card,Completed
+SO-00293,2026-11-15,South,Arun Kumar,Printer,Electronics,7,13498.06,94486.42,9109.52,63766.64,30719.78,125000.0,Credit Card,Completed
+SO-00671,2026-11-15,South,Karthik Raj,Keyboard,Accessories,3,1147.27,3441.81,658.42,1975.26,1466.55,75000.0,Credit Card,Completed
+SO-00340,2026-11-15,East,Sneha Iyer,SSD,Storage,6,6890.64,41343.84,4246.73,25480.38,15863.46,125000.0,Cash,Completed
+SO-00448,2026-11-16,Central,Priya Sharma,Keyboard,Accessories,6,1291.42,7748.52,665.12,3990.72,3757.8,100000.0,Credit Card,Completed
+SO-00683,2026-11-17,Central,Sneha Iyer,Keyboard,Accessories,8,1129.73,9037.84,642.85,5142.8,3895.04,50000.0,Credit Card,Completed
+SO-00451,2026-11-17,South,Meera Nair,SSD,Storage,8,5946.32,47570.56,4356.06,34848.48,12722.08,50000.0,Bank Transfer,Completed
+SO-00195,2026-11-17,East,Sneha Iyer,Desk,Furniture,7,9615.77,67310.39,6537.06,45759.42,21550.97,100000.0,Credit Card,Completed
+SO-00274,2026-11-17,East,Meera Nair,SSD,Storage,5,6651.17,33255.85,4157.73,20788.65,12467.2,75000.0,Cash,Completed
+SO-00515,2026-11-17,West,Priya Sharma,Desk,Furniture,6,10164.49,60986.94,6816.23,40897.38,20089.56,125000.0,Credit Card,Completed
+SO-00649,2026-11-17,North,Arun Kumar,Desk,Furniture,8,9889.02,79112.16,6538.56,52308.48,26803.68,125000.0,Bank Transfer,Completed
+SO-00684,2026-11-17,West,Karthik Raj,Keyboard,Accessories,7,1288.93,9022.51,631.36,4419.52,4602.99,125000.0,Credit Card,Completed
+SO-00503,2026-11-18,East,Karthik Raj,Desk,Furniture,5,8843.33,44216.65,6639.47,33197.35,11019.3,50000.0,Cash,Completed
+SO-00337,2026-11-18,West,Arun Kumar,Mouse,Accessories,2,769.15,1538.3,341.15,682.3,856.0,50000.0,UPI,Pending
+SO-00200,2026-11-18,South,Vikram Singh,Laptop,Electronics,7,54925.83,384480.81,40320.81,282245.67,102235.14,150000.0,Credit Card,Completed
+SO-00751,2026-11-18,North,Meera Nair,Headset,Accessories,4,2150.94,8603.76,1228.24,4912.96,3690.8,150000.0,Bank Transfer,Completed
+SO-00466,2026-11-19,South,Meera Nair,Keyboard,Accessories,2,1110.45,2220.9,655.68,1311.36,909.54,125000.0,Credit Card,Completed
+SO-00609,2026-11-19,North,Karthik Raj,Mouse,Accessories,3,797.63,2392.89,362.77,1088.31,1304.58,100000.0,Credit Card,Completed
+SO-00064,2026-11-20,East,Sneha Iyer,Router,Networking,7,4146.17,29023.19,2370.72,16595.04,12428.15,150000.0,Bank Transfer,Pending
+SO-00797,2026-11-20,East,Meera Nair,Keyboard,Accessories,2,1105.03,2210.06,653.44,1306.88,903.18,100000.0,Credit Card,Completed
+SO-00355,2026-11-20,Central,Vikram Singh,Keyboard,Accessories,8,1140.24,9121.92,672.06,5376.48,3745.44,75000.0,Bank Transfer,Pending
+SO-00208,2026-11-20,South,Rahul Menon,Office Chair,Furniture,4,6528.76,26115.04,4423.39,17693.56,8421.48,50000.0,Cash,Completed
+SO-00417,2026-11-20,North,Sneha Iyer,Mouse,Accessories,8,720.6,5764.8,354.77,2838.16,2926.64,100000.0,Cash,Completed
+SO-00404,2026-11-21,West,Arun Kumar,Keyboard,Accessories,4,1325.6,5302.4,643.6,2574.4,2728.0,150000.0,Cash,Completed
+SO-00046,2026-11-21,West,Karthik Raj,Desk,Furniture,2,9832.26,19664.52,6966.87,13933.74,5730.78,50000.0,Credit Card,Completed
+SO-00012,2026-11-22,West,Sneha Iyer,Keyboard,Accessories,6,1329.74,7978.44,637.25,3823.5,4154.94,150000.0,Credit Card,Completed
+SO-00441,2026-11-22,South,Meera Nair,Router,Networking,4,4198.45,16793.8,2456.47,9825.88,6967.92,75000.0,Cash,Completed
+SO-00325,2026-11-22,North,Arun Kumar,Laptop,Electronics,6,48530.54,291183.24,42245.51,253473.06,37710.18,75000.0,UPI,Completed
+SO-00594,2026-11-24,North,Meera Nair,Printer,Electronics,1,12489.92,12489.92,8928.79,8928.79,3561.13,150000.0,Credit Card,Completed
+SO-00141,2026-11-25,East,Rahul Menon,Printer,Electronics,7,12300.99,86106.93,8957.28,62700.96,23405.97,75000.0,Credit Card,Completed
+SO-00555,2026-11-25,East,Meera Nair,Headset,Accessories,7,2375.72,16630.04,1296.67,9076.69,7553.35,50000.0,Cash,Completed
+SO-00772,2026-11-26,North,Arun Kumar,Headset,Accessories,4,2165.73,8662.92,1264.3,5057.2,3605.72,150000.0,Cash,Completed
+SO-00265,2026-11-27,West,Divya Rao,Desk,Furniture,5,10500.67,52503.35,6619.95,33099.75,19403.6,100000.0,UPI,Completed
+SO-00145,2026-11-28,South,Sneha Iyer,Laptop,Electronics,5,56224.39,281121.95,40258.88,201294.4,79827.55,100000.0,Credit Card,Cancelled
+SO-00356,2026-11-28,North,Divya Rao,Desk,Furniture,5,9954.5,49772.5,6822.84,34114.2,15658.3,150000.0,Bank Transfer,Completed
+SO-00347,2026-11-28,South,Karthik Raj,Headset,Accessories,2,2108.93,4217.86,1245.17,2490.34,1727.52,150000.0,UPI,Pending
+SO-00691,2026-11-29,North,Rahul Menon,SSD,Storage,1,5740.74,5740.74,4364.96,4364.96,1375.78,100000.0,Credit Card,Completed
+SO-00511,2026-11-29,West,Vikram Singh,Keyboard,Accessories,4,1293.49,5173.96,630.81,2523.24,2650.72,50000.0,Cash,Completed
+SO-00161,2026-11-29,East,Sneha Iyer,Printer,Electronics,6,12441.84,74651.04,9119.79,54718.74,19932.3,150000.0,Bank Transfer,Completed
+SO-00401,2026-11-30,West,Arun Kumar,Mouse,Accessories,8,763.87,6110.96,341.0,2728.0,3382.96,75000.0,UPI,Completed
